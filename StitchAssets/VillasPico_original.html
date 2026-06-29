@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,700;1,400;1,700&amp;family=Manrope:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "secondary-fixed-dim": "#b2cf9e",
+                    "on-tertiary-fixed": "#241a00",
+                    "on-primary-container": "#afbfa7",
+                    "surface-container-high": "#e8e8e3",
+                    "on-secondary-container": "#526b42",
+                    "surface-bright": "#fafaf5",
+                    "tertiary-fixed": "#ffe088",
+                    "primary-fixed-dim": "#bbcbb3",
+                    "primary-fixed": "#d7e7ce",
+                    "secondary": "#4c653d",
+                    "on-surface": "#1a1c19",
+                    "on-primary": "#ffffff",
+                    "inverse-surface": "#2f312e",
+                    "on-background": "#1a1c19",
+                    "inverse-on-surface": "#f1f1ec",
+                    "error-container": "#ffdad6",
+                    "primary-container": "#404e3b",
+                    "primary": "#2a3726",
+                    "on-secondary": "#ffffff",
+                    "on-error": "#ffffff",
+                    "background": "#fafaf5",
+                    "surface-container-low": "#f4f4ef",
+                    "surface-variant": "#e3e3de",
+                    "tertiary-fixed-dim": "#e9c349",
+                    "tertiary": "#735c00",
+                    "on-error-container": "#93000a",
+                    "surface": "#fafaf5",
+                    "on-secondary-fixed-variant": "#354d27",
+                    "on-tertiary": "#ffffff",
+                    "on-tertiary-container": "#4e3d00",
+                    "surface-container-highest": "#e3e3de",
+                    "on-secondary-fixed": "#0b2002",
+                    "inverse-primary": "#bbcbb3",
+                    "on-surface-variant": "#444841",
+                    "surface-dim": "#dadad5",
+                    "surface-tint": "#54624e",
+                    "surface-container": "#eeeee9",
+                    "on-primary-fixed-variant": "#3d4b38",
+                    "error": "#ba1a1a",
+                    "on-tertiary-fixed-variant": "#574500",
+                    "tertiary-container": "#cca730",
+                    "on-primary-fixed": "#121f0f",
+                    "secondary-container": "#ceecb8",
+                    "secondary-fixed": "#ceecb8",
+                    "surface-container-lowest": "#ffffff",
+                    "outline": "#757870",
+                    "outline-variant": "#c4c8bf"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Noto Serif"],
+                    "body": ["Manrope"],
+                    "label": ["Manrope"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-depth-shift {
+            background-color: rgba(250, 250, 245, 0.7);
+        }
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: rgba(255, 255, 255, 0.1);
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(42, 55, 38, 0.4), rgba(42, 55, 38, 0.1));
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/70 dark:bg-stone-900/70 backdrop-blur-xl">
+<nav class="flex justify-between items-center w-full px-8 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-['Noto_Serif'] italic font-bold text-emerald-900 dark:text-emerald-100">Villas Pico</div>
+<ul class="hidden md:flex gap-10 items-center">
+<li><a class="font-['Noto_Serif'] italic text-lg tracking-tight text-emerald-900 dark:text-emerald-400 border-b-2 border-emerald-900/30 dark:border-emerald-400/30 pb-1" href="#">Home</a></li>
+<li><a class="font-['Noto_Serif'] italic text-lg tracking-tight text-emerald-800/70 dark:text-stone-400 hover:text-emerald-900 dark:hover:text-stone-100 transition-colors" href="#">Villas</a></li>
+<li><a class="font-['Noto_Serif'] italic text-lg tracking-tight text-emerald-800/70 dark:text-stone-400 hover:text-emerald-900 dark:hover:text-stone-100 transition-colors" href="#">Experiences</a></li>
+<li><a class="font-['Noto_Serif'] italic text-lg tracking-tight text-emerald-800/70 dark:text-stone-400 hover:text-emerald-900 dark:hover:text-stone-100 transition-colors" href="#">Gallery</a></li>
+<li><a class="font-['Noto_Serif'] italic text-lg tracking-tight text-emerald-800/70 dark:text-stone-400 hover:text-emerald-900 dark:hover:text-stone-100 transition-colors" href="#">Contact</a></li>
+</ul>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-md font-label uppercase tracking-widest text-xs font-bold hover:bg-primary-container transition-all scale-95 active:scale-90">
+                Book Now
+            </button>
+</nav>
+</header>
+<main>
+<!-- Massive Hero Section -->
+<section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Massive panoramic view of misty green mountain peaks under a soft morning sky with ethereal light beams" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBU6BTVj--g0QOAjRy_YKGajhPTAxl56w9oehWZxiOi59HONmf_fxbacsj5Eb_1-pFtCtKL414B6PbfwEYepGq3_TYkLfrp8OvqmLdTFkSwhb6pi-rwntebdMdYON27ZkDbKxLhLAO-_MIzt588w404t0AXAH0-sQMqcglR02jfL7el0vz_HTUpaUNGLrmue6aaWgRYobnlORrHgJcuSnzqwxg78qvQ2dmrOjXnYHhpyV-lVspqnBFw0Ho4kTbUmgZcWJ7_kgO8GJMg"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 text-center px-4">
+<h1 class="font-headline italic text-7xl md:text-9xl text-white mb-8 tracking-tighter">Villas Pico</h1>
+<p class="text-white/90 text-lg md:text-xl font-light tracking-[0.2em] uppercase mb-12 max-w-2xl mx-auto">Where Earth Meets the Sky</p>
+<button class="bg-surface-container-lowest text-primary px-12 py-5 rounded-md font-label uppercase tracking-widest text-sm font-bold hover:bg-primary hover:text-on-primary transition-all duration-300">
+                    Reserve Now
+                </button>
+</div>
+<div class="absolute bottom-12 left-1/2 -translate-x-1/2 text-white/60 flex flex-col items-center gap-2">
+<span class="text-[10px] uppercase tracking-[0.4em]">Scroll to Discover</span>
+<span class="material-symbols-outlined animate-bounce">expand_more</span>
+</div>
+</section>
+<!-- Experiences Bento Grid -->
+<section class="py-32 px-8 max-w-screen-2xl mx-auto">
+<div class="mb-20">
+<h2 class="font-headline italic text-5xl text-primary mb-4">Curated Moments</h2>
+<p class="text-on-surface-variant font-body max-w-md">Our experiences are designed to reconnect you with the raw beauty of the natural world.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6 h-auto md:h-[800px]">
+<!-- Horseback Riding -->
+<div class="md:col-span-8 relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Majestic brown horse standing in a sun-drenched alpine meadow with soft forest background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGu2U-AonDEKhOJ2xqJ436IXkZ4c36IPCs08nBT03BhEm0aw10koTtzyZSbLQpjGADAxhEJvimSRG3RwGd6HMEpdVeTEN_KFS-AIEUQ7qBx6D7hkx1S-Ka8wE8Ky3y1sNpLL5ibXpfMZN6H2qZvflcn1c3aJUmxJfUTst6bofJwgtDplI3q9aiNQNV9qm70FlgS-mgvRJjD11qGlroLjqH81uOwIeiuMTnh_nhvm2aOGjCh2pvAT8yUbUrsGO3hQzPSfUK-PfozdFJ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10 text-white">
+<span class="text-[10px] uppercase tracking-widest mb-2 block text-secondary-fixed-dim">Outdoor Pursuits</span>
+<h3 class="font-headline italic text-4xl">Horseback Riding</h3>
+<p class="text-white/80 mt-2 max-w-xs font-light text-sm">Traverse the ridge lines with noble companions.</p>
+</div>
+</div>
+<!-- Hiking -->
+<div class="md:col-span-4 relative group overflow-hidden rounded-xl bg-surface-container">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Close up of hiking boots on a rugged mountain trail with blurred forest floor details" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCErRlGXTUaw0Rf8r4XKV2k1iisk_F-_dZUaG8MpE62unTv4wguC_oyHmwVsU9fgk8hEBn8HM4D_b9aUJzDAmZ5J0VS4OVzGBme_wxdh0hS9m5bGVhu4uT6fwt-YKV3NN8eioyafATClWfTe41-ikrLMq55zZ92WtsYDLQvW8qTsI2wfffUTCJbospqJ2f2oHQJ_zbLE5i960xvQL-glrk-vtibgKtqffpJqCNowDYkEI80qGbXTsN4T56-rhwiIJK7lgroY7SO4c7O"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute bottom-10 left-10 text-white">
+<h3 class="font-headline italic text-3xl">Forest Hiking</h3>
+<p class="text-white/80 mt-2 font-light text-sm">Hidden trails through ancient pine.</p>
+</div>
+</div>
+<!-- Gastronomy -->
+<div class="md:col-span-12 relative group overflow-hidden rounded-xl bg-surface-container h-[400px]">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Elegant outdoor dining table set with crystal glasses and local produce at twilight in a forest clearing" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPW7JATNgtwLkSeuikXzZonwj_6q5yak7fIkb6-F20i2dDDNG5O6ZXgjbT4MuZGD_WYAMm8J8LocVtBc4esYHl6ON46NvZ-MIWp9knEuv_xybpZ1Y66zYbvjbKXlGYqfOLvN8Gqo9rVk8swBGqJpEZY8A2ezO-DHQgzYbyul5_ZyJCJnZ-vG5DsKP1KU53RbRODfZce9Xs-9cqHKaj6gFzMePQO8SEj1rLH5Yc9sUzmeFcPmFofYHKmD4ooIvBVdswzxmgC3sCKVND"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+<div class="absolute inset-0 flex flex-col justify-end p-12 text-white">
+<div class="flex justify-between items-end">
+<div>
+<h3 class="font-headline italic text-5xl">Alpine Gastronomy</h3>
+<p class="text-white/80 mt-2 max-w-lg font-light">Locally sourced, Michelin-inspired dining under the canopy of the stars.</p>
+</div>
+<span class="material-symbols-outlined text-4xl">restaurant</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Booking Form Section -->
+<section class="relative min-h-[800px] flex items-center justify-center py-20">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="Sunlight filtering through a dense lush forest canopy with vibrant green leaves and tall tree trunks" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW3vfSu-Vb11Ty64VXAt2wpjvPFxMldbHje6rO_t20Ux7Clmq4nXfVANdATvTy2QurLms6qD8cb7kQBVOOSkmfadrwZKElgPL6zzaMErw2WtOiQkv1MCNWsvmcRphIgmDJs4HazPJtBYEUbX-ARqb_U9HFcG2StMxT_YEQX_Bwg-O4Je65-0yMNMgoEcD2Rnxmv98tWs6Kk3ro9HTAxlKFfHjrUkCt2cdq3CI2pF1J_owFQOMfWW864U15NKBxaTXQlYvxlAFie06o"/>
+<div class="absolute inset-0 bg-primary/40 backdrop-blur-sm"></div>
+</div>
+<div class="relative z-10 w-full max-w-4xl px-8">
+<div class="glass-panel p-12 md:p-20 rounded-xl border border-white/10 shadow-2xl">
+<div class="text-center mb-16">
+<h2 class="font-headline italic text-5xl text-white mb-4">Plan Your Escape</h2>
+<div class="w-12 h-[1px] bg-secondary-fixed-dim mx-auto"></div>
+</div>
+<form class="grid grid-cols-1 md:grid-cols-2 gap-x-12 gap-y-10">
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-white/60">Full Name</label>
+<input class="w-full bg-transparent border-0 border-b border-white/20 text-white placeholder:text-white/30 py-3 focus:ring-0 focus:border-white transition-colors" placeholder="Johnathan Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-white/60">Email Address</label>
+<input class="w-full bg-transparent border-0 border-b border-white/20 text-white placeholder:text-white/30 py-3 focus:ring-0 focus:border-white transition-colors" placeholder="hello@retreat.com" type="email"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-white/60">Check In</label>
+<input class="w-full bg-transparent border-0 border-b border-white/20 text-white py-3 focus:ring-0 focus:border-white transition-colors" type="date"/>
+</div>
+<div class="space-y-2">
+<label class="font-label text-xs uppercase tracking-widest text-white/60">Guests</label>
+<select class="w-full bg-transparent border-0 border-b border-white/20 text-white py-3 focus:ring-0 focus:border-white transition-colors appearance-none">
+<option class="text-on-surface">2 Guests</option>
+<option class="text-on-surface">4 Guests</option>
+<option class="text-on-surface">6+ Guests</option>
+</select>
+</div>
+<div class="md:col-span-2 pt-6">
+<button class="w-full bg-surface-bright text-primary font-bold uppercase tracking-widest py-5 rounded-md hover:bg-secondary-container hover:text-on-secondary-container transition-all">
+                                Confirm Reservation
+                            </button>
+</div>
+</form>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-emerald-900 dark:bg-stone-950 w-full border-t border-emerald-800/20">
+<div class="flex flex-col md:flex-row justify-between items-center px-12 py-16 w-full gap-8 max-w-screen-2xl mx-auto">
+<div class="text-xl font-['Noto_Serif'] italic text-stone-100">Villas Pico</div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-400 hover:text-emerald-200 transition-colors" href="#">Privacy Policy</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-400 hover:text-emerald-200 transition-colors" href="#">Terms of Service</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-400 hover:text-emerald-200 transition-colors" href="#">Sustainability</a>
+<a class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-400 hover:text-emerald-200 transition-colors" href="#">Careers</a>
+</div>
+<p class="font-['Manrope'] text-sm uppercase tracking-widest text-stone-400">© 2024 Villas Pico. A Digital Retreat.</p>
+</div>
+</footer>
+</body></html>

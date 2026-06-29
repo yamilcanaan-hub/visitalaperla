@@ -1,0 +1,244 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Poppins", sans-serif;
+  --font-serif: "Poppins", sans-serif;
+  
+  /* Section Themes - Predefined and Permanent */
+  
+  /* 1. Main / Blue (Portal de las Nubes) */
+  --color-blue-primary: #0474C4;
+  --color-blue-light: #A8C4EC;
+  --color-blue-dark: #114D7D;
+  --color-blue-muted: #06457F;
+  --color-blue-accent: #2A9ABF;
+  --color-blue-bone: #F3F8FF;
+
+  /* 2. Nature / Green (Camino de Guadalupe) */
+  --color-nature-primary: #0B636C;
+  --color-nature-light: #033537;
+  --color-nature-dark: #D9A014;
+  --color-nature-muted: #C69A2D;
+  --color-nature-accent: #05565E;
+  --color-nature-bone: #F5F0E8;
+
+  /* 3. Adventure / Warm (Villas Pico) */
+  --color-adventure-primary: #135E4B;
+  --color-adventure-light: #4CB572;
+  --color-adventure-dark: #A1D8B5;
+  --color-adventure-muted: #4CB572;
+  --color-adventure-accent: #A1D8B5;
+  --color-adventure-bone: #CCDCDB;
+
+  /* 4. Luxury / Earth (Cascadas el Paraiso) */
+  --color-luxury-primary: #09A484;
+  --color-luxury-light: #B1C60F;
+  --color-luxury-dark: #1C385E;
+  --color-luxury-muted: #EACD10;
+  --color-luxury-accent: #55AD90;
+  --color-luxury-bone: #F2F7F6;
+
+  /* 5. Cielo (Villas Puerta del Cielo) */
+  --color-cielo-primary: #0455BF;
+  --color-cielo-light: #0597F2;
+  --color-cielo-dark: #023373;
+  --color-cielo-muted: #F20530;
+  --color-cielo-accent: #287726;
+  --color-cielo-bone: #F0F6FC;
+
+  /* 6. Pico (Villas Pico de Orizaba) */
+  --color-pico-primary: #A2CF4E;
+  --color-pico-light: #A9DBB2;
+  --color-pico-dark: #474332;
+  --color-pico-muted: #B0A892;
+  --color-pico-accent: #6AA983;
+  --color-pico-bone: #F7F6F2;
+
+  /* 7. El Lince (Centro Ecoturístico) */
+  --color-lince-primary: #B46258;
+  --color-lince-light: #A6A9D0;
+  --color-lince-dark: #35627A;
+  --color-lince-muted: #E5AEA9;
+  --color-lince-accent: #8E9A98;
+  --color-lince-bone: #F5F5F5;
+
+  /* Global Whites */
+  --color-pure-white: #FFFFFF;
+  --color-glass-white: rgba(255, 255, 255, 0.05);
+  --color-glass-dark: rgba(0, 0, 0, 0.1);
+
+  /* Aliases for backward compatibility with brand nomenclature */
+  --color-brand-primary: var(--color-blue-primary);
+  --color-brand-light: var(--color-blue-light);
+  --color-brand-dark: var(--color-blue-dark);
+  --color-brand-muted: var(--color-blue-muted);
+  --color-brand-white: var(--color-pure-white);
+  --color-brand-400: var(--color-blue-primary);
+  --color-brand-300: var(--color-blue-light);
+}
+
+:root {
+  font-family: "Poppins", sans-serif !important;
+  line-height: 1.6;
+  font-weight: 400;
+
+  color-scheme: light;
+  color: var(--color-blue-dark);
+  background-color: var(--color-pure-white);
+
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  font-family: "Poppins", sans-serif !important;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-pure-white);
+}
+
+@media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+}
+
+/* Glassmorphism Classes */
+.glass-nav {
+  background: rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(15px) saturate(180%);
+  -webkit-backdrop-filter: blur(15px) saturate(180%);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Section Specific Utilities */
+.section-blue { --bg: var(--color-blue-primary); --text: var(--color-pure-white); --bg-bone: var(--color-blue-bone); }
+.section-nature { --bg: var(--color-nature-primary); --text: var(--color-pure-white); --bg-bone: var(--color-nature-bone); }
+.section-adventure { --bg: var(--color-adventure-primary); --text: var(--color-pure-white); --bg-bone: var(--color-adventure-bone); }
+.section-luxury { --bg: var(--color-luxury-primary); --text: var(--color-pure-white); --bg-bone: var(--color-luxury-bone); }
+.section-cielo { --bg: var(--color-cielo-primary); --text: var(--color-pure-white); --bg-bone: var(--color-cielo-bone); }
+.section-pico { --bg: var(--color-pico-primary); --text: var(--color-pure-white); --bg-bone: var(--color-pico-bone); }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Poppins", sans-serif !important;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+@media (max-width: 1024px) {
+  html, body {
+    overflow-x: clip;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    overflow-wrap: break-word;
+    word-wrap: break-word;
+    -webkit-hyphens: auto;
+    hyphens: auto;
+  }
+}
+
+/* 4.3 Animated Rainbow Border for Buttons */
+@keyframes rainbow {
+  0% { transform: scale(1); background-position: 0% 0%, 0% 0%; }
+  50% { transform: scale(1.02); background-position: 0% 0%, 100% 0%; }
+  100% { transform: scale(1); background-position: 0% 0%, 200% 0%; }
+}
+
+@keyframes animated-gradient-text {
+  0% { background-position: 0% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-gradient-text {
+  animation: animated-gradient-text linear infinite;
+}
+
+/* Global Fix for Italic Clipping in Tighter Tracking */
+h1.tracking-tighter, h2.tracking-tighter, .tracking-tighter {
+  padding-right: 0.05em;
+  padding-left: 0.05em;
+  margin-right: -0.05em;
+  margin-left: -0.05em;
+}
+
+.italic {
+  padding-right: 0.1em;
+}
+
+
+.btn-animated-border {
+  border: 4px solid transparent !important;
+  border-radius: 10px !important;
+  
+  /* Layer 1: Solid background clipped to padding-box */
+  /* Layer 2: Rainbow gradient clipped to border-box */
+  background-image: 
+    linear-gradient(var(--btn-bg), var(--btn-bg)),
+    var(--btn-border-gradient) !important;
+    
+  background-clip: padding-box, border-box !important;
+  -webkit-background-clip: padding-box, border-box !important;
+  
+  background-origin: padding-box, border-box !important;
+  -webkit-background-origin: padding-box, border-box !important;
+  
+  background-size: 200% 100%, 200% 100% !important;
+  animation: rainbow 3s linear infinite;
+  transition: transform 0.3s ease;
+}
+
+/* Palette assignments */
+.btn-rainbow-blue {
+  --btn-bg: var(--color-blue-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-blue-primary), var(--color-blue-light), var(--color-blue-accent), var(--color-blue-muted), var(--color-blue-dark), var(--color-blue-primary));
+}
+
+.btn-rainbow-nature {
+  --btn-bg: var(--color-nature-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-nature-primary), var(--color-nature-light), var(--color-nature-accent), var(--color-nature-muted), var(--color-nature-dark), var(--color-nature-primary));
+}
+
+.btn-rainbow-adventure {
+  --btn-bg: var(--color-adventure-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-adventure-primary), var(--color-adventure-light), var(--color-adventure-accent), var(--color-adventure-muted), var(--color-adventure-dark), var(--color-adventure-primary));
+}
+
+.btn-rainbow-luxury {
+  --btn-bg: var(--color-luxury-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-luxury-primary), var(--color-luxury-light), var(--color-luxury-accent), var(--color-luxury-muted), var(--color-luxury-dark), var(--color-luxury-primary));
+}
+
+.btn-rainbow-cielo {
+  --btn-bg: var(--color-cielo-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-cielo-primary), var(--color-cielo-light), var(--color-cielo-accent), var(--color-cielo-muted), var(--color-cielo-dark), var(--color-cielo-primary));
+}
+
+.btn-rainbow-pico {
+  --btn-bg: var(--color-pico-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-pico-primary), var(--color-pico-light), var(--color-pico-accent), var(--color-pico-muted), var(--color-pico-dark), var(--color-pico-primary));
+}
+
+/* Text Variants */
+.btn-variant-dark {
+  color: var(--color-pure-white);
+}
+
+.btn-variant-light {
+  --btn-bg: var(--color-pure-white);
+  color: var(--color-blue-dark);
+}
+
