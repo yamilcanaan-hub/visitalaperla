@@ -2,58 +2,57 @@ export const attractions = [
   {
     id: 'camino-guadalupe',
     title: 'Camino de Guadalupe',
-    description: 'Peregrinación espiritual a las faldas del volcán.',
-    tag: 'Fe y Naturaleza',
+    description: 'Donde la fe se encuentra con la naturaleza.',
+    tag: 'FE · NATURALEZA',
     image: '/assets/atraccioncamino.webp',
     link: '/camino-de-guadalupe'
   },
   {
-    id: 'villas-pico',
-    title: 'Villas Pico',
-    description: '¡Tu casa en la montaña!',
-    tag: 'Hospedaje de Altura',
-    image: '/assets/Villaspico.webp',
-    link: '/villas-pico'
-  },
-  {
     id: 'puerta-cielo',
-    title: 'Puerta del Cielo',
-    description: 'Donde la tierra toca el firmamento.',
-    tag: 'Aventura de Altura',
+    title: 'Villas Puerta del Cielo',
+    description: 'Donde la tierra toca las nubes.',
+    tag: 'AMANECER · NUBES',
     image: '/assets/villaspuertadelcielo.webp',
     link: '/villas-puerta-del-cielo'
   },
   {
+    id: 'villas-pico',
+    title: 'Villas Pico de Orizaba',
+    description: 'Tu casa en la montaña.',
+    tag: 'MONTAÑA · AVENTURA',
+    image: '/assets/Villaspico.webp',
+    link: '/villas-pico'
+  },
+  {
     id: 'cascadas-paraiso',
-    title: 'Cascadas Paraíso',
-    description: 'El secreto mejor guardado de Veracruz',
-    tag: 'Naturaleza Viva',
+    title: 'Cascadas El Paraíso',
+    description: 'El secreto mejor guardado de Veracruz.',
+    tag: 'AGUA · JARDINES',
     image: '/assets/Cascadas.webp',
     link: '/cascadas-el-paraiso'
   },
   {
     id: 'cabanas-lince',
     title: 'Cabañas El Lince',
-    description: 'Comodidad y calidez en medio del frío volcánico.',
-    tag: 'Descanso',
-    image: encodeURI('/Imagenes/cabañaslince/centrolince.webp'),
+    description: 'Donde el volcán se toca con las manos.',
+    tag: 'VOLCÁN · AVENTURA',
+    image: encodeURI('/Imagenes/cabanaslince/centrolince.webp'),
     link: '/cabanas-el-lince'
   },
   {
     id: 'eco-volcan',
     title: 'Villas Eco del Volcán',
-    description: 'Un refugio ecológico a las faldas de la montaña.',
-    tag: 'Sustentabilidad',
-    image: encodeURI('/Imagenes/villasecodelvolcan/Villas Eco del Volcan.webp'),
+    description: 'Una noche bajo las estrellas del volcán.',
+    tag: 'ESTRELLAS · NATURALEZA',
+    image: encodeURI('/Imagenes/villasecodelvolcan/ecodelvolcanhero.webp'),
     link: '/villas-eco-volcan'
   },
   {
     id: 'centro-misionero',
     title: 'Centro Misionero',
-    description: 'Espacio de encuentro y transformación.',
-    tag: 'Paz y Retiro',
+    description: 'Un alto en el camino para el alma.',
+    tag: 'RETIRO · ESPIRITUAL',
     image: '/assets/centromisionero.webp',
-    status: 'Próximamente',
-    link: '#'
+    link: '/centro-misionero'
   }
 ];

@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { Compass, MessageSquare, ArrowLeft, Heart, Sparkles, Calendar, Music } from 'lucide-react';
 import { AnimatedGradientText } from '../components/ui/AnimatedGradientText';
 import Footer from '../components/sections/Footer';
+import SEO from '../components/ui/SEO';
 
 const Fiestas = () => {
   const pageReveal = {
@@ -17,28 +18,28 @@ const Fiestas = () => {
       title: "12 de Diciembre",
       date: "Diciembre",
       desc: "Nuestra fiesta patronal gigante en honor a la Virgen de Guadalupe. Peregrinaciones, danzas autóctonas y fuegos pirotécnicos.",
-      img: "/Imagenes/Experiencias Unicas/WhatsApp Image 2026-05-27 at 15.07.01.jpeg",
+      img: "/Imagenes/fiestas/fiestasprincipal.webp",
       span: "lg:col-span-1"
     },
     {
       title: "Carnaval de la Montaña",
       date: "Febrero / Marzo",
       desc: "Coloridos desfiles tradicionales, comparsas vestidas con trajes típicos bordados y máscaras artesanales talladas a mano.",
-      img: "/Imagenes/Experiencias Unicas/Mirador.jpeg",
+      img: "/Imagenes/fiestas/fiestas1.webp",
       span: "lg:col-span-2"
     },
     {
       title: "Semana Santa Alpinista",
       date: "Marzo / Abril",
       desc: "Una conmemoración solemne e impresionante en la que los habitantes realizan viacrucis en senderos ecológicos y cumbres del bosque.",
-      img: "/Imagenes/cascadas el paraiso/Galeria/Cascadas el Paraiso-4.jpg",
+      img: "/Imagenes/fiestas/fiestas2.webp",
       span: "lg:col-span-2"
     },
     {
       title: "Identidad y Tradición",
       date: "Noviembre",
       desc: "Concurso de ofrendas monumentales, desfile de catrinas y rituales del Día de Muertos con respeto ancestral.",
-      img: "/Imagenes/Experiencias Unicas/Puente Tibetano.webp",
+      img: "/Imagenes/fiestas/fiestas-4.webp",
       span: "lg:col-span-1"
     }
   ];
@@ -51,6 +52,12 @@ const Fiestas = () => {
 
   return (
     <div className="min-h-screen bg-[var(--color-luxury-dark)] text-white overflow-hidden relative flex flex-col justify-between">
+      <SEO
+        title="Fiestas y Tradiciones | La Perla"
+        description="Vive las festividades que dan vida y color a las montañas de La Perla: peregrinaciones, danzas, carnavales y celebraciones del Día de Muertos."
+        image="/Imagenes/fiestas/fiestasprincipal.webp"
+        url="/fiestas"
+      />
       {/* Background elements */}
       <div className="absolute top-0 left-0 w-96 h-96 bg-[var(--color-luxury-primary)]/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/3 right-0 w-96 h-96 bg-[var(--color-luxury-light)]/5 rounded-full blur-[150px] pointer-events-none" />

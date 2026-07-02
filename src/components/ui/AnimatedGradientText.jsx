@@ -6,8 +6,13 @@ export function AnimatedGradientText({
   className,
   colorFrom,
   colorTo,
+  colorVia,
   speed = 2,
 }) {
+  const gradient = colorVia 
+    ? `linear-gradient(to right, ${colorFrom}, ${colorVia}, ${colorTo}, ${colorVia}, ${colorFrom})`
+    : `linear-gradient(to right, ${colorFrom}, ${colorTo}, ${colorFrom})`;
+
   return (
     <span
       className={twMerge(
@@ -15,7 +20,7 @@ export function AnimatedGradientText({
         className
       )}
       style={{
-        backgroundImage: `linear-gradient(to right, ${colorFrom}, ${colorTo}, ${colorFrom})`,
+        backgroundImage: gradient,
         animationDuration: `${speed}s`,
       }}
     >

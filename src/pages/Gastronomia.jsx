@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { Utensils, Coffee, Fish, Flame, Compass, MessageSquare, ArrowLeft, Heart, Sparkles } from 'lucide-react';
 import { AnimatedGradientText } from '../components/ui/AnimatedGradientText';
 import Footer from '../components/sections/Footer';
+import SEO from '../components/ui/SEO';
 
 const Gastronomia = () => {
   const pageReveal = {
@@ -17,28 +18,28 @@ const Gastronomia = () => {
       title: "La Trucha Alegre",
       specialty: "Trucha a las brasas y empapelada",
       desc: "Deliciosas truchas criadas en manantiales locales de agua cristalina, preparadas al momento con sazón de leña tradicional.",
-      img: "/assets/Comida.jpg",
+      img: "/Imagenes/gastronomia/truchas.webp",
       span: "lg:col-span-2"
     },
     {
       title: "Cafetal del Bosque",
       specialty: "Café de altura y pan de comal",
       desc: "Granos cultivados a más de 2,200 metros sobre el nivel del mar. Un tostado artesanal que deleita los sentidos.",
-      img: "/Imagenes/cascadas el paraiso/Cascadaselparaisoalimentacion.webp",
+      img: "/Imagenes/gastronomia/chocolate.webp",
       span: "lg:col-span-1"
     },
     {
       title: "Cocina de Humo Doña Juana",
       specialty: "Antojitos y picaditas de comal",
       desc: "La verdadera sazón hogareña. Tortillas hechas a mano, salsas de molcajete y mole artesanal cocinado en ollas de barro.",
-      img: "/assets/Comida.jpg",
+      img: "/Imagenes/gastronomia/antojitos.webp",
       span: "lg:col-span-1"
     },
     {
       title: "Terraza de la Montaña",
       specialty: "Cortes de carne y mixología local",
       desc: "Una experiencia culinaria premium con la mejor vista panorámica del cañón y el Pico de Orizaba.",
-      img: "/Imagenes/cascadas el paraiso/Galeria/Cascadas el Paraiso-5.jpg",
+      img: "/Imagenes/gastronomia/sazon.webp",
       span: "lg:col-span-2"
     }
   ];
@@ -51,6 +52,12 @@ const Gastronomia = () => {
 
   return (
     <div className="min-h-screen bg-[var(--color-luxury-dark)] text-white overflow-hidden relative flex flex-col justify-between">
+      <SEO
+        title="Gastronomía Local | La Perla"
+        description="Truchas a las brasas, café de altura, antojitos de comal y cortes de montaña. Descubre los restaurantes y sabores locales de La Perla, Veracruz."
+        image="/Imagenes/gastronomia/sazon.webp"
+        url="/gastronomia"
+      />
       {/* Background elements */}
       <div className="absolute top-0 right-0 w-96 h-96 bg-[var(--color-luxury-primary)]/10 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-1/3 left-0 w-96 h-96 bg-[var(--color-luxury-light)]/5 rounded-full blur-[150px] pointer-events-none" />

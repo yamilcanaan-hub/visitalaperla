@@ -21,6 +21,8 @@ const Gastronomia = lazy(() => import('./pages/Gastronomia'));
 const Fiestas = lazy(() => import('./pages/Fiestas'));
 const CabanasElLince = lazy(() => import('./pages/CabanasElLince'));
 const VillasEcoVolcan = lazy(() => import('./pages/VillasEcoVolcan'));
+const CentroMisionero = lazy(() => import('./pages/CentroMisionero'));
+const NotFound = lazy(() => import('./pages/NotFound'));
 // Componente para resetear el scroll al cambiar de página
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -52,9 +54,11 @@ function App() {
               <Route path="/villas-puerta-del-cielo" element={<VillasPuertaDelCielo />} />
               <Route path="/cabanas-el-lince" element={<CabanasElLince />} />
               <Route path="/villas-eco-volcan" element={<VillasEcoVolcan />} />
+              <Route path="/centro-misionero" element={<CentroMisionero />} />
               <Route path="/experiencias" element={<Experiencias />} />
               <Route path="/gastronomia" element={<Gastronomia />} />
               <Route path="/fiestas" element={<Fiestas />} />
+              <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
         </AnimatePresence>

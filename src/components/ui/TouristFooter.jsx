@@ -11,7 +11,7 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
   const accentColor = `var(--color-${paletteCategory}-accent)`;
 
   return (
-    <footer id="contacto-footer" className="pt-16 px-6 border-t border-white/10 relative overflow-hidden flex flex-col justify-between min-h-[50vh]" style={{ backgroundColor: darkColor }}>
+    <footer id="contacto-footer" className="pt-16 px-6 border-t border-white/10 relative overflow-hidden flex flex-col justify-between min-h-[50vh]" style={{ backgroundColor: accentColor }}>
       <div className="max-w-7xl mx-auto relative z-10 w-full mb-12">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
           

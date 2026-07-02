@@ -1,11 +1,75 @@
 @import "tailwindcss";
 
 @theme {
-  --font-sans: "Poppins", sans-serif;
-  --font-serif: "Poppins", sans-serif;
+  --font-sans: "Montserrat", sans-serif;
+  --font-serif: "Cormorant Garamond", serif;
   
-  /* Section Themes - Predefined and Permanent */
+  /* Colores Globales de Marca */
+  --color-bone-universal: #F4EEE2;
+  --color-gold-opcional: #D9A526;
+  --color-texto-oscuro: #1A1A1A;
   
+  /* 1. Camino de Guadalupe */
+  --color-nature-primary: #1C6E6E;
+  --color-nature-accent: #D9A526;
+  --color-nature-light: #D6EAEA;
+  --color-nature-bone: #F4EEE2;
+  --color-nature-dark: #0F3D3D;
+  --color-nature-muted: #5C8C8C;
+  
+  /* 2. Villas Puerta del Cielo */
+  --color-cielo-primary: #2C4A6E;
+  --color-cielo-accent: #8B2515;
+  --color-cielo-light: #D0D9E6;
+  --color-cielo-bone: #F4EEE2;
+  --color-cielo-dark: #162537;
+  --color-cielo-muted: #5A738F;
+  
+  /* 3. Villas Pico de Orizaba */
+  --color-pico-primary: #2F5D3A;
+  --color-pico-accent: #C47820;
+  --color-pico-light: #D2E0D5;
+  --color-pico-bone: #F4EEE2;
+  --color-pico-dark: #193320;
+  --color-pico-muted: #6B8E73;
+  
+  /* 4. Cascadas El Paraiso */
+  --color-luxury-primary: #5E3A5C;
+  --color-luxury-accent: #1A8A9E;
+  --color-luxury-light: #E0D3DF;
+  --color-luxury-bone: #F4EEE2;
+  --color-luxury-dark: #332032;
+  --color-luxury-muted: #8E738E;
+  
+  /* 5. Cabanas El Lince */
+  --color-lince-primary: #3A3A42;
+  --color-lince-accent: #4A6A8A;
+  --color-lince-light: #D0D0D3;
+  --color-lince-bone: #F4EEE2;
+  --color-lince-dark: #202024;
+  --color-lince-muted: #73737C;
+  
+  /* 6. Villas Eco del Volcan */
+  --color-eco-primary: #3D2C5A;
+  --color-eco-accent: #8B9FCC;
+  --color-eco-light: #D3CEDF;
+  --color-eco-bone: #F4EEE2;
+  --color-eco-dark: #221832;
+  --color-eco-muted: #7A6F8F;
+  
+  /* 7. Centro Misionero */
+  --color-misionero-primary: #4A7FA5;
+  --color-misionero-accent: #C8B89A;
+  --color-misionero-light: #C8DDE9;
+  --color-misionero-bone: #F4EEE2;
+  --color-misionero-dark: #29475D;
+  --color-misionero-muted: #8AAEC6;
+
+  /* Global Whites */
+  --color-pure-white: #FFFFFF;
+  --color-glass-white: rgba(255, 255, 255, 0.05);
+  --color-glass-dark: rgba(0, 0, 0, 0.1);
+
   /* 1. Main / Blue (Portal de las Nubes) */
   --color-blue-primary: #0474C4;
   --color-blue-light: #A8C4EC;
@@ -14,60 +78,7 @@
   --color-blue-accent: #2A9ABF;
   --color-blue-bone: #F3F8FF;
 
-  /* 2. Nature / Green (Camino de Guadalupe) */
-  --color-nature-primary: #0B636C;
-  --color-nature-light: #033537;
-  --color-nature-dark: #D9A014;
-  --color-nature-muted: #C69A2D;
-  --color-nature-accent: #05565E;
-  --color-nature-bone: #F5F0E8;
-
-  /* 3. Adventure / Warm (Villas Pico) */
-  --color-adventure-primary: #135E4B;
-  --color-adventure-light: #4CB572;
-  --color-adventure-dark: #A1D8B5;
-  --color-adventure-muted: #4CB572;
-  --color-adventure-accent: #A1D8B5;
-  --color-adventure-bone: #CCDCDB;
-
-  /* 4. Luxury / Earth (Cascadas el Paraiso) */
-  --color-luxury-primary: #09A484;
-  --color-luxury-light: #B1C60F;
-  --color-luxury-dark: #1C385E;
-  --color-luxury-muted: #EACD10;
-  --color-luxury-accent: #55AD90;
-  --color-luxury-bone: #F2F7F6;
-
-  /* 5. Cielo (Villas Puerta del Cielo) */
-  --color-cielo-primary: #0455BF;
-  --color-cielo-light: #0597F2;
-  --color-cielo-dark: #023373;
-  --color-cielo-muted: #F20530;
-  --color-cielo-accent: #287726;
-  --color-cielo-bone: #F0F6FC;
-
-  /* 6. Pico (Villas Pico de Orizaba) */
-  --color-pico-primary: #A2CF4E;
-  --color-pico-light: #A9DBB2;
-  --color-pico-dark: #474332;
-  --color-pico-muted: #B0A892;
-  --color-pico-accent: #6AA983;
-  --color-pico-bone: #F7F6F2;
-
-  /* 7. El Lince (Centro Ecoturístico) */
-  --color-lince-primary: #B46258;
-  --color-lince-light: #A6A9D0;
-  --color-lince-dark: #35627A;
-  --color-lince-muted: #E5AEA9;
-  --color-lince-accent: #8E9A98;
-  --color-lince-bone: #F5F5F5;
-
-  /* Global Whites */
-  --color-pure-white: #FFFFFF;
-  --color-glass-white: rgba(255, 255, 255, 0.05);
-  --color-glass-dark: rgba(0, 0, 0, 0.1);
-
-  /* Aliases for backward compatibility with brand nomenclature */
+  /* Legacy Aliases */
   --color-brand-primary: var(--color-blue-primary);
   --color-brand-light: var(--color-blue-light);
   --color-brand-dark: var(--color-blue-dark);
@@ -75,10 +86,16 @@
   --color-brand-white: var(--color-pure-white);
   --color-brand-400: var(--color-blue-primary);
   --color-brand-300: var(--color-blue-light);
+  
+  --color-adventure-primary: var(--color-pico-primary);
+  --color-adventure-light: var(--color-pico-light);
+  --color-adventure-dark: var(--color-pico-accent);
+  --color-adventure-muted: var(--color-pico-light);
+  --color-adventure-accent: var(--color-pico-accent);
 }
 
 :root {
-  font-family: "Poppins", sans-serif !important;
+  font-family: var(--font-sans) !important;
   line-height: 1.6;
   font-weight: 400;
 
@@ -92,7 +109,7 @@
 }
 
 * {
-  font-family: "Poppins", sans-serif !important;
+  font-family: var(--font-sans) !important;
 }
 
 html, body {
@@ -131,10 +148,12 @@ html, body {
 .section-luxury { --bg: var(--color-luxury-primary); --text: var(--color-pure-white); --bg-bone: var(--color-luxury-bone); }
 .section-cielo { --bg: var(--color-cielo-primary); --text: var(--color-pure-white); --bg-bone: var(--color-cielo-bone); }
 .section-pico { --bg: var(--color-pico-primary); --text: var(--color-pure-white); --bg-bone: var(--color-pico-bone); }
+.section-lince { --bg: var(--color-lince-primary); --text: var(--color-pure-white); --bg-bone: var(--color-lince-bone); }
+.section-eco { --bg: var(--color-eco-primary); --text: var(--color-pure-white); --bg-bone: var(--color-eco-bone); }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: "Poppins", sans-serif !important;
-  font-weight: 800;
+  font-family: var(--font-sans) !important;
+  font-weight: 700;
   letter-spacing: -0.03em;
 }
 
@@ -230,6 +249,21 @@ h1.tracking-tighter, h2.tracking-tighter, .tracking-tighter {
 .btn-rainbow-pico {
   --btn-bg: var(--color-pico-primary);
   --btn-border-gradient: linear-gradient(90deg, var(--color-pico-primary), var(--color-pico-light), var(--color-pico-accent), var(--color-pico-muted), var(--color-pico-dark), var(--color-pico-primary));
+}
+
+.btn-rainbow-lince {
+  --btn-bg: var(--color-lince-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-lince-primary), var(--color-lince-light), var(--color-lince-accent), var(--color-lince-muted), var(--color-lince-dark), var(--color-lince-primary));
+}
+
+.btn-rainbow-eco {
+  --btn-bg: var(--color-eco-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-eco-primary), var(--color-eco-light), var(--color-eco-accent), var(--color-eco-muted), var(--color-eco-dark), var(--color-eco-primary));
+}
+
+.btn-rainbow-gold {
+  --btn-bg: #d4af37;
+  --btn-border-gradient: linear-gradient(90deg, #d4af37, #fef08a, #ffffff, #fef08a, #d4af37);
 }
 
 /* Text Variants */

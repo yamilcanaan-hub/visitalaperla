@@ -1,7 +1,7 @@
 import React, { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useMotionValueEvent } from 'framer-motion';
 
-const VideoItem = ({ item, isActive }) => {
+const VideoItem = ({ item, isActive, palette }) => {
   const videoRef = useRef(null);
 
   // Auto-play / pause based on visibility
@@ -25,26 +25,26 @@ const VideoItem = ({ item, isActive }) => {
         preload="metadata"
         className="absolute inset-0 w-full h-full object-cover"
       />
+      {/* Base gradient to make text readable (REMOVED as per user request) */}
       
-      {/* Base gradient to make text readable */}
-      <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent pointer-events-none" />
-
       {/* Text Content */}
-      <div className="absolute inset-0 flex flex-col justify-end items-start p-8 md:p-16 lg:p-24 text-left w-full">
-        <h2 className="text-4xl md:text-5xl lg:text-7xl font-sans font-bold text-white tracking-tight drop-shadow-xl mb-4">
-          {item.title}
-        </h2>
-        {item.subtitle && (
-          <p className="text-white/90 font-medium text-lg md:text-xl drop-shadow-lg max-w-2xl">
-            {item.subtitle}
-          </p>
-        )}
+      <div className="absolute left-4 md:left-8 bottom-4 md:bottom-8 z-10 flex flex-col justify-end items-start max-w-[90vw] md:max-w-2xl lg:max-w-3xl">
+        <div className={`bg-[var(--color-${palette}-primary)]/40 backdrop-blur-md border border-white/20 rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 shadow-2xl`}>
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold text-white tracking-tight drop-shadow-xl mb-2 md:mb-3">
+            {item.title}
+          </h2>
+          {item.subtitle && (
+            <p className="text-white/90 font-medium text-base md:text-lg drop-shadow-lg">
+              {item.subtitle}
+            </p>
+          )}
+        </div>
       </div>
     </div>
   );
 };
 
-const StickyVideoScroll = ({ items = [] }) => {
+const StickyVideoScroll = ({ items = [], palette = 'nature' }) => {
   const containerRef = useRef(null);
   const [activeIndex, setActiveIndex] = useState(0);
 
@@ -71,23 +71,24 @@ const StickyVideoScroll = ({ items = [] }) => {
   });
 
   return (
-    <section ref={containerRef} style={{ height: containerHeight }} className="relative bg-[#0A0A0A]">
+    <section ref={containerRef} style={{ height: containerHeight }} className={`relative bg-[var(--color-${palette}-dark)]`}>
       <div className="sticky top-0 h-screen w-full overflow-hidden">
         <motion.div 
-          animate={{ x: `-${activeIndex * 100}vw` }} 
+          animate={{ y: `-${activeIndex * 100}vh` }} 
           transition={{ 
             type: "spring", 
             stiffness: 120, 
             damping: 25,
             mass: 1
           }}
-          className="flex h-full w-max will-change-transform"
+          className="flex flex-col h-max w-full will-change-transform"
         >
           {items.map((item, idx) => (
             <VideoItem 
               key={idx} 
               item={item} 
               isActive={idx === activeIndex}
+              palette={palette}
             />
           ))}
         </motion.div>

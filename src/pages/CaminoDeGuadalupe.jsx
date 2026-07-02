@@ -2,32 +2,29 @@ import React, { useRef, useState, useEffect } from 'react';
 import { motion, useScroll, useTransform, AnimatePresence, useMotionValueEvent, useSpring, useMotionValue } from 'framer-motion';
 import { MessageCircle, Map, Mountain, Heart, Users, Download, Mail, Phone, MapPin, MousePointerClick, User, Calendar, Home, Compass, Utensils, Sparkles } from 'lucide-react';
 import Panorama360 from '../components/ui/Panorama360';
-import VideoSection from '../components/ui/VideoSection';
 import StickyVideoScroll from '../components/ui/StickyVideoScroll';
 import Hero from '../components/sections/Hero';
 import { AnimatedGradientText } from '../components/ui/AnimatedGradientText';
 import AnimatedCounterBlock from '../components/ui/AnimatedCounterBlock';
 import TouristFooter from '../components/ui/TouristFooter';
-import CinemaGallery from '../components/ui/CinemaGallery';
 import ParallaxDivider from '../components/ui/ParallaxDivider';
-import ScrollRevealStory from '../components/sections/ScrollRevealStory';
+import MosaicStoryReveal from '../components/sections/MosaicStoryReveal';
 import VirginsCarousel from '../components/ui/VirginsCarousel';
+import CinemaGallery from '../components/ui/CinemaGallery';
+import SEO from '../components/ui/SEO';
 
 const CaminoDeGuadalupe = () => {
 
   const cardsData = [
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe1.jpg", title: "Fe en el Orizaba", id: 1 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe2.jpg", title: "Senderos de Paz", id: 2 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe3.jpg", title: "Naturaleza Viva", id: 3 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe4.jpg", title: "Tradición Local", id: 4 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe5.jpg", title: "Bosque Mágico", id: 5 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe7.jpg", title: "Alturas de Fe", id: 6 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe8.jpg", title: "El Jardín", id: 7 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe9.jpg", title: "Refugios de Fe", id: 8 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe10.jpg", title: "Camino Sagrado", id: 9 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe11.jpg", title: "Niebla y Luz", id: 10 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe12.jpg", title: "Bajo su Manto", id: 11 },
-    { url: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe13.jpg", title: "Horizonte", id: 12 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-2.webp", title: "Fe en el Orizaba", id: 1 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-3.webp", title: "Senderos de Paz", id: 2 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-4.webp", title: "Naturaleza Viva", id: 3 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-5.webp", title: "Tradición Local", id: 4 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-6.webp", title: "Bosque Mágico", id: 5 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-7.webp", title: "Alturas de Fe", id: 6 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-8.webp", title: "El Jardín", id: 7 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-9.webp", title: "Refugios de Fe", id: 8 },
+    { url: "/Imagenes/Camino de Guadalupe/Galeria/galeria-10.webp", title: "Camino Sagrado", id: 9 },
   ];
 
   // Scroll Parallax for Hero
@@ -36,45 +33,13 @@ const CaminoDeGuadalupe = () => {
   const heroOpacity = useTransform(scrollY, [0, 600], [1, 0.3]);
 
 
-  const expansionRef = useRef(null);
-  const { scrollYProgress: expansionProgress } = useScroll({
-    target: expansionRef,
-    offset: ["start start", "end end"]
-  });
-
-  const [showStory, setShowStory] = useState(false);
-  useMotionValueEvent(expansionProgress, "change", (latest) => {
-    setShowStory(latest > 0.35);
-  });
-
-  const focalWidth = useTransform(expansionProgress, [0.0, 0.4], ["35vw", "100vw"]);
-  const focalHeight = useTransform(expansionProgress, [0.0, 0.4], ["55vh", "100vh"]);
-  const focalRadius = useTransform(expansionProgress, [0.0, 0.4], ["24px", "0px"]);
-  const focalScale = useTransform(expansionProgress, [0.0, 0.7], [1, 1.05]);
-  const sideOpacity = useTransform(expansionProgress, [0.0, 0.25], [0.85, 0]);
-  const sideXLeft = useTransform(expansionProgress, [0.0, 0.25], ["0vw", "-22vw"]);
-  const sideXRight = useTransform(expansionProgress, [0.0, 0.25], ["0vw", "22vw"]);
-  const overlayOpacity = useTransform(expansionProgress, [0, 0.4, 0.45, 1], [0, 0, 1, 1]);
-  
-  const title1Y = useTransform(expansionProgress, [0.45, 0.5], [40, 0]);
-  const title1Opacity = useTransform(expansionProgress, [0, 0.45, 0.5, 1], [0, 0, 1, 1]);
-  
-  const title2Y = useTransform(expansionProgress, [0.5, 0.55], [40, 0]);
-  const title2Opacity = useTransform(expansionProgress, [0, 0.5, 0.55, 1], [0, 0, 1, 1]);
-  
-  const textY = useTransform(expansionProgress, [0.55, 0.6], [40, 0]);
-  const textOpacity = useTransform(expansionProgress, [0, 0.55, 0.6, 1], [0, 0, 1, 1]);
-  
-  const btnOpacity = useTransform(expansionProgress, [0, 0.6, 0.65, 1], [0, 0, 1, 1]);
-  const btnY = useTransform(expansionProgress, [0.6, 0.65], [40, 0]);
-
   const sendWhatsApp = (e) => {
     e.preventDefault();
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
-    const phone = "5212727221953";
-    const text = `¡Hola Camino de Guadalupe! ⛰️%0A%0AMe gustaría solicitar información para una visita:%0A%0A👤 *Nombre:* ${data.name}%0A👥 *Personas:* ${data.guests}%0A📅 *Fecha estimada:* ${data.date}%0A%0A¡Muchas gracias!`;
-    window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+    const phone = "5212721067176";
+    const text = `¡Hola Camino de Guadalupe! ⛰️\n\nMe gustaría solicitar información para una visita:\n\n👤 *Nombre:* ${data.name}\n👥 *Personas:* ${data.guests}\n📅 *Fecha estimada:* ${data.date}\n\n¡Muchas gracias!`;
+    window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
   };
 
   const revealProps = {
@@ -85,15 +50,21 @@ const CaminoDeGuadalupe = () => {
   };
 
   return (
-    <main className="bg-[var(--color-nature-bone)] text-slate-900 overflow-x-clip font-sans">
+    <main className="bg-[var(--color-nature-bone)] text-[var(--color-nature-primary)] overflow-x-clip font-sans">
+      <SEO 
+        title="Camino de Guadalupe | Visita La Perla"
+        description="Donde la fe se encuentra con la naturaleza. Un viaje espiritual único bajo el manto de la Virgen, con 17 plazas de fe al aire libre y 100 km de recorrido boscoso."
+        image="/Imagenes/Camino de Guadalupe/Caminodeguadalupehero.webp"
+        url="/camino-de-guadalupe"
+      />
       
       {/* 1. Hero Section */}
       <div className="section-nature">
         <Hero 
-          title={<>Camino de<br /><AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Guadalupe</AnimatedGradientText></>}
-          subtitle="Un viaje espiritual único. Descubre la naturaleza del Pico de Orizaba bajo el manto de la Virgen."
+          title={<><span className="whitespace-nowrap">Camino de</span><br /><AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Guadalupe</AnimatedGradientText></>}
+          subtitle="Donde la fe se encuentra con la naturaleza."
           badge="Ruta Espiritual · La Perla"
-          buttonColorClass="btn-rainbow-nature btn-variant-dark"
+          buttonColorClass="btn-animated-border btn-rainbow-gold btn-variant-dark shadow-2xl flex items-center justify-center transition-transform hover:scale-[1.02]"
           actionText="Explorar la Ruta"
           onActionClick={() => document.getElementById('ruta').scrollIntoView({ behavior: 'smooth' })}
           bgElement={
@@ -109,23 +80,25 @@ const CaminoDeGuadalupe = () => {
 
       {/* 2. Animated Counter */}
       <AnimatedCounterBlock 
-        bgColorClass="bg-[var(--color-nature-dark)]" 
+        title="El Recorrido en Números"
+        bgColorClass="bg-[var(--color-nature-primary)]" 
+        accentColorClass="text-[var(--color-nature-accent)]"
         stats={[
-          { value: "12", suffix: "km", label: "Diarios Recomendados" },
-          { value: "17", suffix: "", label: "Plazas/Refugios" },
-          { value: "2200", suffix: " msnm", label: "Altitud Promedio" },
-          { value: "3+", suffix: "d", label: "Días de Peregrinaje" }
+          { value: "17", suffix: "", label: "Plazas al aire libre" },
+          { value: "100", suffix: " km", label: "De recorrido" },
+          { value: "1800", suffix: " m", label: "De ascenso" },
+          { value: "365", suffix: " d", label: "Acceso libre al año" }
         ]} 
       />
 
       {/* 2.5 Text Intro before Videos */}
       <section className="py-24 px-6 bg-[var(--color-nature-bone)] text-center relative z-10">
         <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-sans font-black italic text-[var(--color-nature-primary)] mb-6 uppercase tracking-tighter">
-            Tienes que <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Vivirlo</AnimatedGradientText>
+          <h2 className="text-4xl md:text-5xl lg:text-6xl font-sans font-black text-[var(--color-nature-primary)] mb-6 uppercase tracking-tighter leading-tight">
+            17 plazas, un solo camino:<br /> <span className="text-[#d4af37]">el de tu reencuentro.</span>
           </h2>
-          <p className="text-lg md:text-xl text-slate-600 font-medium leading-relaxed">
-            Las fotos no bastan. Recorre sus senderos de niebla, respira el aire puro y experimenta la paz profunda que solo el Camino de Guadalupe ofrece.
+          <p className="text-lg md:text-xl text-[var(--color-nature-primary)]/80 font-medium leading-relaxed max-w-3xl mx-auto">
+            Un recorrido de fe a través de 17 plazas al aire libre, el Jardín de Guadalupe y el Centro Misionero. El Camino de Guadalupe conecta la fe con la naturaleza de La Perla.
           </p>
         </div>
       </section>
@@ -136,20 +109,20 @@ const CaminoDeGuadalupe = () => {
           {
             src: encodeURI("/videos/Camino de Guadalupe/Caminodeguadalupe1.mp4"),
             poster: encodeURI("/Imagenes/Camino de Guadalupe/eljardin.webp"),
-            title: "Fe Viva",
-            subtitle: "Un peregrinaje impulsado por la devoción a la Virgen."
+            title: <span style={{ color: '#d4af37' }}>La devoción hecha paisaje</span>,
+            subtitle: "Cada plaza es un alto para caminar, rezar y contemplar la montaña a tu propio ritmo."
           },
           {
             src: encodeURI("/videos/Camino de Guadalupe/Caminodeguadalupe2.mp4"),
-            poster: encodeURI("/Imagenes/Camino de Guadalupe/17plazas.webp"),
-            title: "Reencuentro",
-            subtitle: "«Vuelve a encontrarte» en la inmensidad de la montaña."
+            poster: encodeURI("/Imagenes/Camino de Guadalupe/imagen1.webp"),
+            title: <span style={{ color: '#d4af37' }}>El valle a tus pies</span>,
+            subtitle: "Alcanza los 1,800 metros de ascenso, donde el paisaje deja de ser paisaje y se siente por dentro."
           },
           {
             src: encodeURI("/videos/Camino de Guadalupe/Caminodeguadalupe3.mp4"),
-            poster: encodeURI("/Imagenes/Camino de Guadalupe/Cumbre.webp"),
-            title: "Naturaleza",
-            subtitle: "Descubre la grandeza de la creación a cada paso."
+            poster: encodeURI("/Imagenes/Camino de Guadalupe/panoramica2.webp"),
+            title: <span style={{ color: '#d4af37' }}>Un santuario en las nubes</span>,
+            subtitle: "Estructuras, imágenes y capillas abiertas al horizonte que te reconectan contigo y con Dios."
           }
         ]}
       />
@@ -158,60 +131,56 @@ const CaminoDeGuadalupe = () => {
       <section id="atractivos" className="py-24 px-6 bg-[var(--color-nature-bone)]">
         <div className="container mx-auto max-w-7xl">
           <div className="text-center mb-16 max-w-3xl mx-auto relative z-10">
-            <span className="text-[var(--color-nature-muted)] font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">Paradas Obligadas</span>
-            <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-dark)] uppercase italic tracking-tighter mb-6">
-              Tesoros <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Únicos</AnimatedGradientText>
+            <span className="text-[var(--color-nature-muted)] font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">El Recorrido</span>
+            <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-primary)] uppercase tracking-tighter mb-6">
+              Paradas <span className="text-[#d4af37]">Obligadas</span>
             </h2>
-            <p className="text-lg md:text-xl text-[var(--color-nature-dark)]/80 leading-relaxed font-medium mb-6">
-              A lo largo de los senderos boscosos, encontrarás lugares especiales que no te puedes perder. Estas paradas invitan al descanso, la contemplación y la conexión espiritual en plena montaña.
+            <p className="text-lg md:text-xl text-[var(--color-nature-primary)]/80 leading-relaxed font-medium mb-6">
+              A lo largo de los 100 kilómetros, encontrarás espacios que invitan al silencio y la contemplación profunda. Descubre las atracciones principales de nuestra ruta.
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 auto-rows-[350px]">
-             {/* 1. Centro Misionero (Large Box) */}
+             {/* 1. Centro Misionero (col-8) */}
             <motion.div {...revealProps} className="md:col-span-8 relative rounded-[2rem] overflow-hidden group shadow-lg hover:shadow-2xl transition-shadow duration-500">
-              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/imagen4.webp")}')` }} />
-               <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
-               <div className="absolute inset-x-0 bottom-[15%] z-10 px-6 md:px-8 pb-3">
-                 <h3 className="text-2xl md:text-3xl font-sans font-black uppercase italic tracking-tighter text-white drop-shadow-lg">Centro Misionero</h3>
-               </div>
-               <div className="absolute inset-x-0 bottom-0 h-[15%] bg-[var(--color-nature-primary)]/50 backdrop-blur-md border-t border-white/20 px-5 md:px-6 transition-colors hover:bg-[var(--color-nature-primary)]/70 flex items-center overflow-hidden z-10">
-                 <p className="text-white text-xs md:text-sm font-medium leading-snug drop-shadow-sm line-clamp-2">Corazón de la travesía: un espacio cálido para acoger y preparar espiritualmente a los peregrinos.</p>
+              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/bentobox/centromisionero.webp")}')` }} />
+               <div className="absolute inset-x-2 md:inset-x-4 bottom-2 md:bottom-4 bg-[var(--color-nature-primary)]/40 backdrop-blur-md border border-white/20 rounded-xl p-3 md:p-4 transition-all duration-500 overflow-hidden group-hover:bg-[var(--color-nature-primary)]/80 flex flex-col justify-end z-10">
+                 <h3 className="text-lg md:text-xl font-sans font-black uppercase tracking-tighter text-white drop-shadow-lg">Centro Misionero</h3>
+                 <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500">
+                    <p className="text-white/90 text-xs md:text-sm font-medium leading-relaxed overflow-hidden mt-0 group-hover:mt-2 transition-all duration-500">Una casa de retiros frente a una vista sobrecogedora del valle. El ruido del mundo se queda afuera y el alma encuentra descanso.</p>
+                 </div>
                </div>
             </motion.div>
             
-             {/* 2. Jardín de Guadalupe (Tall Box) */}
+             {/* 2. Jardín de Guadalupe (col-4 row-2) */}
             <motion.div {...revealProps} transition={{ delay: 0.1 }} className="md:col-span-4 md:row-span-2 relative rounded-[2rem] overflow-hidden group shadow-lg hover:shadow-2xl transition-shadow duration-500">
-              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/eljardin.webp")}')` }} />
-               <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
-               <div className="absolute inset-x-0 bottom-[15%] z-10 px-6 md:px-8 pb-3">
-                 <h3 className="text-2xl md:text-3xl font-sans font-black uppercase italic tracking-tighter text-white drop-shadow-lg">Jardín de Guadalupe</h3>
-               </div>
-               <div className="absolute inset-x-0 bottom-0 h-[15%] bg-[var(--color-nature-primary)]/50 backdrop-blur-md border-t border-white/20 px-5 md:px-6 transition-colors hover:bg-[var(--color-nature-primary)]/70 flex items-center overflow-hidden z-10">
-                 <p className="text-white text-xs md:text-sm font-medium leading-snug drop-shadow-sm line-clamp-2">Un santuario natural de paz absoluta y sanación emocional en el abrazo de la montaña.</p>
+              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/bentobox/jardindeguadalupe.webp")}')` }} />
+               <div className="absolute inset-x-2 md:inset-x-4 bottom-2 md:bottom-4 bg-[var(--color-nature-primary)]/40 backdrop-blur-md border border-white/20 rounded-xl p-3 md:p-4 transition-all duration-500 overflow-hidden group-hover:bg-[var(--color-nature-primary)]/80 flex flex-col justify-end z-10">
+                 <h3 className="text-lg md:text-xl font-sans font-black uppercase tracking-tighter text-white drop-shadow-lg">Jardín de Guadalupe</h3>
+                 <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500">
+                    <p className="text-white/90 text-xs md:text-sm font-medium leading-relaxed overflow-hidden mt-0 group-hover:mt-2 transition-all duration-500">Un espacio sagrado con estructuras, imágenes y una capilla abierta al horizonte, desde uno de los puntos más altos.</p>
+                 </div>
                </div>
             </motion.div>
             
-             {/* 3. 17 Plazas (Small Box) */}
+             {/* 3. 17 Plazas (col-4) */}
             <motion.div {...revealProps} transition={{ delay: 0.2 }} className="md:col-span-4 relative rounded-[2rem] overflow-hidden group shadow-lg hover:shadow-2xl transition-shadow duration-500">
-              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/17plazas.webp")}')` }} />
-               <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
-               <div className="absolute inset-x-0 bottom-[15%] z-10 px-6 md:px-8 pb-3">
-                 <h3 className="text-2xl md:text-3xl font-sans font-black uppercase italic tracking-tighter text-white drop-shadow-lg">17 Plazas</h3>
-               </div>
-               <div className="absolute inset-x-0 bottom-0 h-[15%] bg-[var(--color-nature-primary)]/50 backdrop-blur-md border-t border-white/20 px-5 md:px-6 transition-colors hover:bg-[var(--color-nature-primary)]/70 flex items-center overflow-hidden z-10">
-                 <p className="text-white text-xs md:text-sm font-medium leading-snug drop-shadow-sm line-clamp-2">17 oasis de fe para descansar y renovar tu alma en cada parada del ascenso.</p>
+              <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/bentobox/17imagenes.webp")}')` }} />
+               <div className="absolute inset-x-2 md:inset-x-4 bottom-2 md:bottom-4 bg-[var(--color-nature-primary)]/40 backdrop-blur-md border border-white/20 rounded-xl p-3 md:p-4 transition-all duration-500 overflow-hidden group-hover:bg-[var(--color-nature-primary)]/80 flex flex-col justify-end z-10">
+                 <h3 className="text-lg md:text-xl font-sans font-black uppercase tracking-tighter text-white drop-shadow-lg">17 Plazas</h3>
+                 <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500">
+                    <p className="text-white/90 text-xs md:text-sm font-medium leading-relaxed overflow-hidden mt-0 group-hover:mt-2 transition-all duration-500">Un recorrido de fe que atraviesa La Perla. Aquí la devoción se vuelve paisaje: cada plaza es un alto para caminar, rezar y contemplar la montaña.</p>
+                 </div>
                </div>
             </motion.div>
             
-             {/* 4. Vistas del Pico (Small Box) */}
+             {/* 4. Vistas al Pico (col-4) */}
             <motion.div {...revealProps} transition={{ delay: 0.3 }} className="md:col-span-4 relative rounded-[2rem] overflow-hidden group shadow-lg hover:shadow-2xl transition-shadow duration-500">
-               <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/Cumbre.webp")}')` }} />
-               <div className="absolute inset-x-0 bottom-0 h-48 bg-gradient-to-t from-black/80 via-black/40 to-transparent pointer-events-none" />
-               <div className="absolute inset-x-0 bottom-[15%] z-10 px-6 md:px-8 pb-3">
-                 <h3 className="text-2xl md:text-3xl font-sans font-black uppercase italic tracking-tighter text-white drop-shadow-lg">Vistas del Pico</h3>
-               </div>
-               <div className="absolute inset-x-0 bottom-0 h-[15%] bg-[var(--color-nature-primary)]/50 backdrop-blur-md border-t border-white/20 px-5 md:px-6 transition-colors hover:bg-[var(--color-nature-primary)]/70 flex items-center overflow-hidden z-10">
-                 <p className="text-white text-xs md:text-sm font-medium leading-snug drop-shadow-sm line-clamp-2">Miradores majestuosos con panorámicas inigualables bajo la mirada del Pico de Orizaba.</p>
+               <div className="absolute inset-0 bg-cover bg-center group-hover:scale-105 transition-transform duration-1000" style={{ backgroundImage: `url('${encodeURI("/Imagenes/Camino de Guadalupe/bentobox/vistasalpico.webp")}')` }} />
+               <div className="absolute inset-x-2 md:inset-x-4 bottom-2 md:bottom-4 bg-[var(--color-nature-primary)]/40 backdrop-blur-md border border-white/20 rounded-xl p-3 md:p-4 transition-all duration-500 overflow-hidden group-hover:bg-[var(--color-nature-primary)]/80 flex flex-col justify-end z-10">
+                 <h3 className="text-lg md:text-xl font-sans font-black uppercase tracking-tighter text-white drop-shadow-lg">Vistas al Pico</h3>
+                 <div className="grid grid-rows-[0fr] group-hover:grid-rows-[1fr] transition-all duration-500">
+                    <p className="text-white/90 text-xs md:text-sm font-medium leading-relaxed overflow-hidden mt-0 group-hover:mt-2 transition-all duration-500">El paisaje deja de ser paisaje y se convierte en algo que se siente por dentro. Descubre la majestuosidad del volcán.</p>
+                 </div>
                </div>
             </motion.div>
           </div>
@@ -228,10 +197,10 @@ const CaminoDeGuadalupe = () => {
       <section id="ruta" className="py-32 bg-[var(--color-nature-bone)] px-6 text-center">
         <div className="container mx-auto max-w-5xl">
              <span className="text-[var(--color-nature-muted)] font-bold uppercase tracking-[0.4em] text-[10px] mb-6 block">Recorre El Sendero</span>
-             <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-dark)] tracking-tighter uppercase italic mb-6">
-                Una Ruta de <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Fe</AnimatedGradientText>
+             <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-primary)] tracking-tighter uppercase mb-6">
+                Una Ruta de <span className="text-[#d4af37]">Fe</span>
              </h2>
-             <p className="text-lg md:text-xl text-[var(--color-nature-dark)]/80 leading-relaxed font-medium mb-12 max-w-3xl mx-auto">
+             <p className="text-lg md:text-xl text-[var(--color-nature-primary)]/80 leading-relaxed font-medium mb-12 max-w-3xl mx-auto">
                Visualiza este video para adentrarte en el corazón del recorrido y conocer un adelanto de los senderos y vistas que te esperan en el Camino de Guadalupe.
              </p>
              <div className="aspect-video rounded-3xl overflow-hidden shadow-2xl bg-black flex items-center justify-center relative">
@@ -246,10 +215,10 @@ const CaminoDeGuadalupe = () => {
       <section className="py-24 bg-[var(--color-nature-bone)] px-6 text-center relative z-10">
         <div className="container mx-auto max-w-4xl">
            <motion.div {...revealProps}>
-             <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-dark)] tracking-tighter uppercase italic mb-6">
-                Inmersión en <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">360°</AnimatedGradientText>
+             <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-primary)] tracking-tighter uppercase mb-6">
+                Inmersión en <span className="text-[#d4af37]">360°</span>
              </h2>
-             <p className="text-lg md:text-xl text-[var(--color-nature-dark)]/80 leading-relaxed font-medium mb-10">
+             <p className="text-lg md:text-xl text-[var(--color-nature-primary)]/80 leading-relaxed font-medium mb-10">
                 Pocos lugares en el mundo conservan esta magia intocable. Navega a través del Jardín de Guadalupe y explora este espacio sagrado interactivo.
              </p>
            </motion.div>
@@ -266,8 +235,8 @@ const CaminoDeGuadalupe = () => {
       {/* 11. White Separator Section */}
       <section className="py-24 bg-[var(--color-nature-bone)] px-6 text-center relative z-10">
         <div className="container mx-auto max-w-4xl">
-           <h2 className="text-4xl md:text-5xl font-sans font-black italic text-[var(--color-nature-dark)] mb-6 uppercase tracking-tighter">Inmersión Total</h2>
-           <p className="text-xl text-[var(--color-nature-dark)]/80 leading-relaxed font-medium">
+           <h2 className="text-4xl md:text-5xl font-sans font-black text-[var(--color-nature-primary)] mb-6 uppercase tracking-tighter">Inmersión Total</h2>
+           <p className="text-xl text-[var(--color-nature-primary)]/80 leading-relaxed font-medium">
               Un trayecto trazado para reconectarte con la naturaleza y la fe. Tómate tu tiempo, respira hondo y maravíllate sin prisa.
            </p>
         </div>
@@ -277,92 +246,36 @@ const CaminoDeGuadalupe = () => {
       <ParallaxDivider image="/Imagenes/Camino de Guadalupe/panoramica2.webp" />
 
 
-      {/* Storytelling Section */}
-{/* Preserved: Infinite Scroll Expansion (Now the Storytelling Section) */}
-      <section ref={expansionRef} className="h-[800vh] bg-[var(--color-nature-bone)] relative">
-        <div className="sticky top-0 h-screen w-full flex items-center justify-center overflow-hidden">
-          <div className="relative w-full h-full flex items-center justify-center">
-            
-            {/* Left Wing */}
-            <motion.div 
-              style={{ opacity: sideOpacity, x: sideXLeft }} 
-              className="absolute left-[10%] top-[20%] z-10 pointer-events-none"
-            >
-              <img loading="lazy" src="/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe5.jpg" 
-                className="w-[18vw] h-[45vh] object-cover rounded-3xl shadow-2xl -rotate-12" 
-                alt="Left background"
-              />
-            </motion.div>
-
-            {/* Central Focal Card & Image */}
-            <motion.div 
-              style={{ width: focalWidth, height: focalHeight, borderRadius: focalRadius }}
-              className="relative z-40 shadow-2xl overflow-hidden bg-slate-900"
-            >
-              <motion.img 
-                style={{ scale: focalScale }} 
-                src="/Imagenes/Camino de Guadalupe/caminodeguadalupestory.webp" 
-                className="w-full h-full object-cover" 
-                alt="Main Villas" 
-              />
-              
-              {/* Revealed Text Content overlayed on the image */}
-              <div 
-                className="absolute inset-0 flex flex-col items-center justify-center text-center p-8 z-50 pointer-events-none"
-              >
-                 {showStory && (
-                   <>
-                     <motion.div initial={{ opacity: 0 }} style={{ opacity: overlayOpacity }} className="absolute inset-0 bg-black/45 backdrop-blur-[3px] pointer-events-auto" />
-                     
-                     <h2 className="text-5xl lg:text-8xl font-sans font-black text-white uppercase italic tracking-tighter leading-none mb-6 relative z-10">
-                       <motion.span initial={{ opacity: 0 }} style={{ y: title1Y, opacity: title1Opacity, display: 'inline-block' }}>Únete al</motion.span>
-                       <br />
-                       <motion.span initial={{ opacity: 0 }} style={{ y: title2Y, opacity: title2Opacity, display: 'inline-block' }}>
-                         <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Peregrinar</AnimatedGradientText>
-                       </motion.span>
-                     </h2>
-                     
-                     <motion.p initial={{ opacity: 0 }} style={{ y: textY, opacity: textOpacity }} className="text-white max-w-xl mx-auto leading-relaxed font-medium text-sm md:text-lg mb-10 relative z-10">
-                       Atrévete a vivir el Camino de Guadalupe en persona. Descubre la majestuosidad de la montaña y la profunda devoción de cada peregrino.
-                     </motion.p>
-                     
-                     <motion.a 
-                       initial={{ opacity: 0 }}
-                       style={{ y: btnY, opacity: btnOpacity }}
-                       href="/caminodeguadalupe.pdf"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       className="relative z-10 pointer-events-auto px-10 py-5 rounded-full font-bold uppercase tracking-widest flex items-center gap-3 transition-transform hover:scale-105 shadow-[0_0_40px_rgba(0,0,0,0.5)] bg-[var(--color-nature-primary)] text-white hover:bg-[var(--color-nature-light)]"
-                     >
-                       <Download size={20} />
-                       Descargar Guía
-                     </motion.a>
-                   </>
-                 )}
-              </div>
-            </motion.div>
-
-            {/* Right Wing */}
-            <motion.div 
-              style={{ opacity: sideOpacity, x: sideXRight }} 
-              className="absolute right-[10%] top-[20%] z-10 pointer-events-none"
-            >
-              <img loading="lazy" src="/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe7.jpg" 
-                className="w-[18vw] h-[45vh] object-cover rounded-3xl shadow-2xl rotate-12" 
-                alt="Right background"
-              />
-            </motion.div>
-
-          </div>
-        </div>
-      </section>
+      {/* Storytelling Section (Mosaico Infinite Zoom) */}
+      <MosaicStoryReveal
+        palette="nature"
+        bgClass="bg-[var(--color-nature-bone)]"
+        altPrefix="Camino de Guadalupe"
+        sideImages={[
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-2.webp"),
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-3.webp"),
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-4.webp"),
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-5.webp"),
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-6.webp"),
+          encodeURI("/Imagenes/Camino de Guadalupe/Galeria/galeria-7.webp"),
+        ]}
+        centralImage="/Imagenes/Camino de Guadalupe/caminodeguadalupestory.webp"
+        titlePre="Vuelve a"
+        titleHighlight="Encontrarte"
+        description="México: vuelve a encontrarte. México: sé tú mismo. Te estamos esperando. Ven y descubre la paz del Camino de Guadalupe. No te arrepentirás."
+        pdfLink="#"
+        pdfLabel="Descargar Guía"
+      />
 
       {/* 12. Grid Gallery */}
       <section id="galeria" className="bg-[var(--color-nature-bone)] py-32 px-6 relative z-50">
           <div className="container mx-auto max-w-7xl">
               <div className="mb-16 text-center">
                   <span className="text-[var(--color-nature-muted)] font-black uppercase tracking-[0.4em] text-[10px] mb-4 block">Galería</span>
-                  <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-primary)] uppercase italic tracking-tighter">Momentos del <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Camino</AnimatedGradientText></h2>
+                  <h2 className="text-5xl lg:text-7xl font-sans font-black text-[var(--color-nature-primary)] uppercase tracking-tighter mb-4">Momentos del <span className="text-[#d4af37]">Camino</span></h2>
+                  <p className="text-lg md:text-xl text-[var(--color-nature-primary)]/80 leading-relaxed font-medium max-w-3xl mx-auto">
+                    Explora nuestra galería visual y enamórate de cada rincón y detalle que encontrarás en tu recorrido.
+                  </p>
               </div>
               
               <div className="px-4">
@@ -375,13 +288,13 @@ const CaminoDeGuadalupe = () => {
       {/* 14. Reservas / Contacto (Unified Style) */}
       <section id="contacto" className="relative py-40 overflow-hidden bg-gray-300">
         <div className="absolute inset-0 z-0">
-           <img loading="lazy" src={encodeURI("/Imagenes/Camino de Guadalupe/17plazas.webp")} className="w-full h-full object-cover shadow-2xl" alt="Booking" />
-           <div className="absolute inset-0 bg-gradient-to-br from-black/80 via-black/40 to-black/80" />
+           <img loading="lazy" src={encodeURI("/Imagenes/Camino de Guadalupe/Caminodeguadalupehero.webp")} className="w-full h-full object-cover shadow-2xl" alt="Booking" />
+           <div className="absolute inset-0 bg-gradient-to-br from-black/90 via-black/60 to-black/90" />
         </div>
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
             <motion.div {...revealProps} className="bg-white/15 backdrop-blur-md border border-white/20 p-8 lg:p-16 rounded-[40px] shadow-2xl text-white">
-              <h2 className="text-5xl lg:text-6xl font-sans font-black uppercase italic tracking-tighter leading-none mb-10 text-center">Inicia tu <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Peregrinaje</AnimatedGradientText></h2>
+              <h2 className="text-5xl lg:text-6xl font-sans font-black uppercase tracking-tighter leading-none mb-10 text-center">Inicia tu <span className="text-[#d4af37]">Peregrinaje</span></h2>
               
               <form onSubmit={sendWhatsApp} className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 mb-12">
                 <div className="space-y-2">
@@ -396,7 +309,7 @@ const CaminoDeGuadalupe = () => {
                    <label className="text-[10px] font-black uppercase tracking-widest text-[var(--color-nature-accent)] ml-4 flex items-center gap-2 flex-nowrap"><Calendar size={12} /> Fecha Tentativa</label>
                    <input required name="date" type="date" className="w-full bg-black/40 border border-white/10 rounded-2xl px-6 py-5 text-white outline-none focus:border-[var(--color-nature-primary)] transition-all cursor-pointer" />
                 </div>
-                <button type="submit" className="md:col-span-2 py-6 rounded-2xl font-sans text-xl font-black uppercase tracking-widest btn-animated-border btn-rainbow-nature btn-variant-dark shadow-2xl flex items-center justify-center gap-4 transition-transform hover:scale-[1.02] cursor-pointer">
+                <button type="submit" className="md:col-span-2 py-6 rounded-2xl font-sans text-xl font-black uppercase tracking-widest btn-animated-border btn-rainbow-gold btn-variant-dark shadow-2xl flex items-center justify-center gap-4 transition-transform hover:scale-[1.02] cursor-pointer">
                    <MessageCircle size={24} /> Cotizar por WhatsApp
                 </button>
               </form>
@@ -405,15 +318,15 @@ const CaminoDeGuadalupe = () => {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-white/10">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-[var(--color-nature-accent)]"><Phone size={18} /></div>
-                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Llámanos</p><p className="text-xs font-bold">+52 272 722 1953</p></div>
+                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Llámanos</p><p className="text-xs font-bold">272 106 7176</p></div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-[var(--color-nature-accent)]"><Mail size={18} /></div>
-                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Email</p><p className="text-xs font-bold">contacto@caminodeguadalupe.mx</p></div>
+                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Email</p><p className="text-xs font-bold">caminodeguadalupe.org</p></div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-[var(--color-nature-accent)]"><MapPin size={18} /></div>
-                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Ubicación</p><p className="text-xs font-bold">Palacio Municipal, La Perla</p></div>
+                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Ubicación</p><p className="text-xs font-bold">Av. Rodolfo Lozada Vallejo s/n, Col. Centro, C.P. 94150</p></div>
                 </div>
               </div>
             </motion.div>

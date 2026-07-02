@@ -22,3 +22,8 @@ Si necesitas crear una sección nueva para un destino turístico, DEBES utilizar
 - **Antigravity (Yo)** me encargo típicamente de la maquetación visual, arquitectura UI y nuevas pantallas premium.
 - **Claude** encárgate de la lógica pesada, configuraciones de servidor, optimización masiva, limpiezas y scripts.
 - ¡Asegúrate de hacer **commits** después de lograr un cambio estable para no pisarnos el trabajo!
+
+## Bases de Datos Maestras
+ANTES de modificar o crear cualquier página de un centro turístico, DEBES consultar obligatoriamente los siguientes documentos en la carpeta `Documentos/`:
+1. `LaPerla.txt` / `LaPerla_BaseDatos_Turismo_v2_0_3.docx`: Para paletas de colores, reglas de negocio y precios.
+2. `BaseDatos_Folletos.md`: Para obtener el **copywriting exacto**, teléfonos y capacidades oficiales aprobadas por el Ayuntamiento. NUNCA inventes textos genéricos.

@@ -4,23 +4,14 @@ import { AnimatedGradientText } from './AnimatedGradientText';
 
 const VirginsCarousel = () => {
   const virginsData = [
-    { name: "Nuestra Señora de la Esperanza", location: "La Perla", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe1.jpg" },
-    { name: "Virgen de San Juan de los Lagos", location: "Macuilacatl", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe2.jpg" },
-    { name: "Virgen de Zapopan", location: "San Martín", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe3.jpg" },
-    { name: "Virgen del Rosario", location: "Metlac", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe4.jpg" },
-    { name: "Virgen de la Soledad", location: "Cruz Grande / La Ciénega", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe5.jpg" },
-    { name: "Nuestra Señora de Juquila", location: "Cuchilla / Chilapa", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe7.jpg" },
-    { name: "Virgen de la Asunción", location: "Las Trincheras", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe8.jpg" },
-    { name: "Virgen de la Salud", location: "Rancho Nuevo", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe9.jpg" },
-    { name: "Virgen de la Candelaria", location: "El Minero", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe10.jpg" },
-    { name: "Nuestra Señora de Izamal", location: "Potrero Nuevo", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe11.jpg" },
-    { name: "Virgen de la Caridad", location: "La Mata", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe12.jpg" },
-    { name: "Nuestra Señora del Carmen", location: "Tuzantla", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe13.jpg" },
-    { name: "Virgen de los Remedios", location: "Xometla", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe1.jpg" },
-    { name: "Nuestra Señora de la Luz", location: "Rancho Viejo", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe2.jpg" },
-    { name: "Virgen de la Paz", location: "Zacatlapa", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe3.jpg" },
-    { name: "Nuestra Señora de los Dolores", location: "La Concordia", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe4.jpg" },
-    { name: "Virgen de Guadalupe", location: "Jardín de Guadalupe", image: "/Imagenes/Camino de Guadalupe/Galeria/Camino de Guadalupe5.jpg" },
+    { name: "La Virgen con San Juan Diego", location: "La Ciénega - Cruz Grande", image: "/Imagenes/Camino de Guadalupe/Virgenes/lacienega.webp" },
+    { name: "La Virgen con San José", location: "Metlac", image: "/Imagenes/Camino de Guadalupe/Virgenes/metlac.webp" },
+    { name: "La Virgen con San Juan Pablo II y un joven", location: "Rancho Nuevo", image: "/Imagenes/Camino de Guadalupe/Virgenes/ranchonuevo.webp" },
+    { name: "Virgen de Guadalupe", location: "El Minero", image: "/Imagenes/Camino de Guadalupe/Virgenes/elminero.webp" },
+    { name: "Virgen de Guadalupe", location: "Las Trincheras", image: "/Imagenes/Camino de Guadalupe/Virgenes/lastrincheras.webp" },
+    { name: "Virgen de Guadalupe", location: "Rancho Viejo", image: "/Imagenes/Camino de Guadalupe/Virgenes/ranchoviejo.webp" },
+    { name: "Virgen de Guadalupe", location: "Tuzantla", image: "/Imagenes/Camino de Guadalupe/Virgenes/tuzantla.webp" },
+    { name: "Virgen de Guadalupe", location: "Xometla", image: "/Imagenes/Camino de Guadalupe/Virgenes/xometla.webp" },
   ];
 
   const [currentIndex, setCurrentIndex] = useState(0);
@@ -67,12 +58,12 @@ const VirginsCarousel = () => {
   return (
     <section className="py-24 px-4 bg-white overflow-hidden relative">
       <div className="max-w-7xl mx-auto mb-16 text-center px-4">
-        <span className="text-[var(--color-nature-primary)] font-black uppercase tracking-[0.4em] text-xs mb-4 block">Conoce las 17 Vírgenes</span>
-        <h2 className="text-5xl md:text-7xl font-sans font-black text-[var(--color-nature-primary)] tracking-tighter uppercase italic">
-          Ruta de <AnimatedGradientText colorFrom="var(--color-nature-primary)" colorTo="var(--color-nature-light)">Vírgenes</AnimatedGradientText>
+        <span className="text-[var(--color-nature-primary)] font-black uppercase tracking-[0.4em] text-xs mb-4 block">Conoce las Vírgenes</span>
+        <h2 className="text-5xl md:text-7xl font-sans font-black text-[var(--color-nature-primary)] tracking-tighter uppercase">
+          Ruta de <span className="text-[#d4af37]">Vírgenes</span>
         </h2>
         <p className="max-w-2xl mx-auto mt-6 text-slate-600 font-medium text-sm md:text-base leading-relaxed">
-          En cada una de las 17 plazas encontrarás una representación de la Virgen distinta. Acompaña a los peregrinos y descúbrelas todas en tu camino, dejándote guiar por la fe en medio de la montaña.
+          En cada una de las plazas encontrarás una representación de la Virgen de Guadalupe distinta. Acompaña a los peregrinos y descúbrelas todas en tu camino, dejándote guiar por la fe en medio de la montaña.
         </p>
       </div>
 

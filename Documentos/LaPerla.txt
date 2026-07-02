@@ -1,0 +1,384 @@
+MUNICIPIO DE LA PERLA, VERACRUZ
+El Portal de las Nubes
+BASE DE DATOS MAESTRA — Referencia de Producción
+Versión 2.0  ·  Junio 2026  ·  Responsable: Roberto Yamil Morales Canaán
+0. Instrucciones para IA
+Este documento es la fuente de verdad oficial de la campaña de turismo del Municipio de La Perla, Veracruz. Toda producción de textos, diseños, sitio web, brochures, señalética y materiales audiovisuales debe basarse en el contenido de este archivo.
+⚠ No inventes datos. Si un campo dice [PENDIENTE], avísalo antes de continuar.
+
+1. Identidad General de la Campaña
+1.1 Datos del Cliente
+Municipio
+La Perla, Veracruz, México
+Lema paraguas
+El Portal de las Nubes
+Tipo de proyecto
+Campaña de turismo municipal
+Sitio web
+www.visitalaperla.com
+Año de campaña
+2026
+Responsable prod.
+Roberto Yamil Morales Canaán
+Crédito oficial en materiales
+Fotografía y Diseño: Yamil Canaán
+
+1.2 Constantes de Marca
+Color base / fondo universal
+#F4EEE2 — Bone/Cream
+Tipografía principal
+Montserrat (todos los pesos)
+Tipografía emotiva (títulos)
+Cormorant Garamond
+Elemento institucional
+Escudo municipal — siempre presente en materiales oficiales
+Color gold (opcional)
+#D9A526 — acento decorativo, NO obligatorio
+Código postal
+C.P. 94150, La Perla, Veracruz
+QR text aprobado
+Escanea y planea tu visita
+Crédito en materiales
+Fotografía y Diseño: Yamil Canaán
+
+⚠ El gold #D9A526 es un acento opcional, no color identitario de los centros.
+⚠ NUNCA texto de color sobre otro color de fondo. Texto oscuro sobre fondos claros; texto crema sobre fondos oscuros.
+⚠ Error recurrente a vigilar: código postal escrito como 'Mexic o45678'. Correcto: C.P. 94150.
+
+2. Sistema de Color — Los 7 Centros
+Centro
+HEX Principal
+HEX Acento
+Descripción
+Base universal (todos)
+#F4EEE2
+—
+Bone/Cream — fondo
+Gold (acento opcional)
+#D9A526
+—
+Dorado decorativo
+Camino de Guadalupe
+#1C6E6E
+#D9A526
+Teal + dorado
+Villas Puerta del Cielo
+#2C4A6E
+#8B2515
+Indigo + rojo suave
+Villas Pico de Orizaba
+#2F5D3A
+#C47820
+Verde bosque + naranja
+Cascadas El Paraíso
+#5E3A5C
+#1A8A9E
+Ciruela + turquesa
+Cabañas El Lince
+#3A3A42
+#4A6A8A
+Gris volcán + azul glaciar
+Villas Eco del Volcán
+#3D2C5A
+#8B9FCC
+Morado cosmos + azul pizarra
+Centro Misionero
+#4A7FA5
+#C8B89A
+Azul medio + beige piedra
+
+3. Datos por Centro Turístico
+⚠ Don Darío es el dueño de AMBOS centros: Cascadas El Paraíso Y Cabañas El Lince. Comparten teléfono 272 262 0611. Esto es correcto, no es un error.
+
+3.1 Camino de Guadalupe
+Identidad de marca
+Datos de contacto
+Color identidad: #1C6E6E — Teal
+Dirección: Av. Rodolfo Lozada Vallejo s/n, Col. Centro, C.P. 94150, La Perla, Veracruz.
+Tagline: Donde la fe se encuentra con la naturaleza.
+Teléfono: 272 106 7176
+Tesoro: 17 plazas de fe al aire libre — recorrido peregrino único en Veracruz
+Correo: —
+Horario: Acceso libre todo el año
+Web: caminodeguadalupe.org
+Capacidad: 17 plazas al aire libre · 100 km de recorrido · hasta 1,800 m de ascenso
+QR: Escanea y planea tu visita
+
+⚠ Los nombres de las 17 plazas del Camino están PENDIENTES de confirmar.
+⚠ Página web publicada en visitalaperla.com
+
+3.2 Villas Puerta del Cielo
+Identidad de marca
+Datos de contacto
+Color identidad: #2C4A6E — Indigo / Rojo #8B2515
+Dirección: Camino al Volcán S/N, San Miguel Pilancón, La Perla, Veracruz, C.P. 94150.
+Tagline: Donde la tierra toca las nubes.
+Teléfono: 272 234 2043
+Tesoro: El amanecer sobre el mar de nubes — visto desde 3,400 metros
+Correo: contacto.villas.puertadelcielo@gmail.com
+Horario: Abierto todo el año
+Web: visitalaperla.com
+Capacidad: 10 cabañas · restaurante hasta 500 personas · 3,400 m de altitud
+QR: Escanea y planea tu visita
+
+⚠ Ver Sección 5.1 para estrategia de balance rojo/azul (3 conceptos aprobados).
+⚠ Página web publicada en visitalaperla.com
+
+3.3 Villas Pico de Orizaba
+Identidad de marca
+Datos de contacto
+Color identidad: #2F5D3A — Verde bosque / Naranja #C47820
+Dirección: Predio Loma Panda, La Perla, Veracruz, C.P. 94150.
+Tagline: Tu casa en la montaña.
+Teléfono: 272 722 1953
+Tesoro: El centro más grande y establecido — casi 30 años, 27 cabañas, guías certificados
+Correo: —
+Horario: Abierto todo el año
+Web: villaspicodeorizaba.com
+Capacidad: 27 cabañas · restaurante buffet 90 pax · 4 actividades de montaña
+QR: Escanea y planea tu visita
+
+⚠ CASO ESPECIAL: Villas Pico tiene logo, lema y paleta propios. Respetar su identidad en todos los materiales.
+⚠ Página web publicada en visitalaperla.com
+
+3.4 Cascadas El Paraíso
+Identidad de marca
+Datos de contacto
+Color identidad: #5E3A5C — Ciruela / Turquesa #1A8A9E
+Dirección: Chilapa, La Perla, Veracruz, C.P. 94150.
+Tagline: El secreto mejor guardado de Veracruz.
+Teléfono: 272 262 0611
+Tesoro: Jardín de ensueño con cascadas, hortensias y pozas de agua clara
+Correo: cascadaselparaiso@gmail.com
+Horario: Abierto todo el año
+Web: visitalaperla.com
+Capacidad: 3 cabañas · 16 lugares para hospedar · comedor panorámico · 30 años de servicio
+QR: Escanea y planea tu visita
+
+⚠ Propietario: Don Darío (opera también Cabañas El Lince). Tel compartido: 272 262 0611.
+⚠ Página web publicada en visitalaperla.com
+
+3.5 Cabañas El Lince
+Identidad de marca
+Datos de contacto
+Color identidad: #3A3A42 — Gris volcán / Azul glaciar #4A6A8A
+Dirección: Potrero Nuevo, La Perla, Veracruz, C.P. 94150.
+Tagline: Donde el volcán se toca con las manos.
+Teléfono: 272 262 0611
+Tesoro: La vista más cercana del Pico de Orizaba — desde la puerta de tu cabaña
+Correo: —
+Horario: Abierto todo el año · acceso difícil, camioneta alta recomendada
+Web: visitalaperla.com
+Capacidad: 4 cabañas (2 grandes + 2 chicas) · comedor panorámico · 3,600 m de altitud
+QR: Escanea y planea tu visita
+
+⚠ Propietario: Don Darío (opera también Cascadas El Paraíso). Tel compartido: 272 262 0611.
+⚠ Página web publicada en visitalaperla.com
+
+3.6 Villas Eco del Volcán
+Identidad de marca
+Datos de contacto
+Color identidad: #3D2C5A — Morado cosmos / Azul pizarra #8B9FCC
+Dirección: San Miguel Chinela, La Perla, Veracruz, C.P. 94150.
+Tagline: Una noche bajo las estrellas del volcán.
+Teléfono: 272 106 7176
+Tesoro: Cenar bajo las estrellas a 3,600 metros — el refugio más nuevo de La Perla
+Correo: —
+Horario: Abierto todo el año · noches despejadas ideales para estrellas
+Web: visitalaperla.com — PENDIENTE de construir
+Capacidad: 3 cabañas (1 familiar + 2 glamping) · comedor para 40 pax · mirador corazón
+QR: Escanea y planea tu visita
+
+⚠ Propietario: Eliseo.
+⚠ Página web PENDIENTE de construir.
+⚠ Tagline aprobado: 'Una noche bajo las estrellas del volcán' — sin 'y el volcán'.
+
+3.7 Centro Misionero San Rafael Guízar y Valencia
+Identidad de marca
+Datos de contacto
+Color identidad: #4A7FA5 — Azul medio / Beige piedra #C8B89A
+Dirección: Chilapa, La Perla, Veracruz, C.P. 94150.
+Tagline: Un alto en el camino para el alma.
+Teléfono: 272 106 7176
+Tesoro: Casa de retiros espirituales con vista sobrecogedora al valle — Legionarios de Cristo
+Correo: —
+Horario: Lun–Vie 8:00–18:00, Sáb 8:00–13:00, cerrado domingos. Retiros y hospedaje: reservación previa. PENDIENTE confirmar horarios oficiales.
+Web: centromisionero.org — PENDIENTE de construir
+Capacidad: Hospedaje 155 pax · auditorio 160 pax · comedor 80 pax
+QR: Escanea y planea tu visita
+
+⚠ Administrado por los Legionarios de Cristo. Tono siempre sobrio y reverente — SIN lenguaje comercial.
+⚠ Horarios oficiales PENDIENTES de confirmar.
+⚠ Página web PENDIENTE de construir.
+⚠ QR text: 'Escanea para informes y reservas de retiro' (no el estándar de campaña).
+
+4. Producción Print — Estado Actual
+4.1 Trípticos — COMPLETADOS ✓
+Centro
+Estado
+Notas
+Camino de Guadalupe
+✓ Producido
+Pendiente: nombres de 17 plazas
+Villas Puerta del Cielo
+✓ Producido
+OK
+Villas Pico de Orizaba
+✓ Producido
+OK
+Cascadas El Paraíso
+✓ Producido
+OK
+Cabañas El Lince
+✓ Producido
+Contacto = 272 262 0611 (Don Darío, correcto)
+Villas Eco del Volcán
+✓ Producido
+OK — tagline corregido
+Centro Misionero
+✓ Producido
+QR corregido a tono sobrio
+
+4.2 Flyers — COMPLETADOS ✓
+Centro
+Estado
+Notas
+Camino de Guadalupe
+✓ Producido
+Crédito unificado: Fotografía y Diseño
+Villas Puerta del Cielo
+✓ Producido
+OK
+Villas Pico de Orizaba
+✓ Producido
+Nombre de portada corregido
+Cascadas El Paraíso
+✓ Producido
+OK
+Cabañas El Lince
+✓ Producido
+Tel 272 262 0611 correcto (Don Darío)
+Villas Eco del Volcán
+✓ Producido
+OK
+Centro Misionero
+✓ Producido
+Copy interior corregido
+
+4.3 Banners
+Estado
+En producción — PENDIENTE
+Referencia
+Manual de Banners (en construcción)
+
+5. Decisiones de Diseño Visual
+5.1 Puerta del Cielo — Balance rojo y azul (3 conceptos aprobados)
+Concepto
+Descripción y uso recomendado
+A
+Azul gobierna, rojo firma — azul #2C4A6E protagonista. Rojo solo como acento puntual. Para: folletos informativos, web, señalética.
+B
+Cielo arriba, techos abajo — degradado azul→rojo en portada. Cream separa adentro. Para: portada de tríptico, banners principales.
+C
+Cream como respiración — cream absorbe tensión. Rojo solo como tag. Para: volantes, materiales con mucho texto.
+
+5.2 Centro Misionero — Regla de tono
+⚠ Administrado por Legionarios de Cristo. TODO el material debe ser sobrio y reverente. SIN lenguaje comercial en ningún elemento, incluido el QR.
+QR aprobado: 'Escanea para informes y reservas de retiro' (diferente al estándar de campaña).
+
+5.3 Villas Pico de Orizaba — Identidad propia
+⚠ CASO ESPECIAL: Villas Pico tiene logo, lema y paleta propios consolidados. Respetar siempre su identidad visual. Usar su logo en portada del tríptico.
+
+6. Sitio Web — visitalaperla.com
+Centro
+Estado web
+Notas
+Camino de Guadalupe
+✓ Publicada
+
+Villas Puerta del Cielo
+✓ Publicada
+
+Villas Pico de Orizaba
+✓ Publicada
+
+Cascadas El Paraíso
+✓ Publicada
+
+Cabañas El Lince
+✓ Publicada
+
+Villas Eco del Volcán
+⚠ PENDIENTE
+Página sin construir
+Centro Misionero
+⚠ PENDIENTE
+Página sin construir
+
+⚠ SEO pendiente: meta tags idénticos en todas las páginas (SPA sin diferenciación por ruta). React SPA requiere SSR o prerendering para SEO. og:url con typo pendiente de corregir.
+
+7. Historial de Decisiones
+Fecha
+Tema
+Decisión
+Estado
+2025
+Sistema de color
+Paleta por centro definida. Gold #D9A526 opcional.
+✓ Confirmada
+2025
+Tipografía
+Montserrat principal. Cormorant Garamond para títulos emotivos.
+✓ Confirmada
+2025
+Video / cámara
+Sony FX3 + Atomos Ninja V. PP11 S-Cinetone, 4K 23.976fps, 1/50s, ProRes HQ via HDMI.
+✓ Confirmada
+2025
+Puerta del Cielo color
+Rojo #8B2515 + azul #2C4A6E. 3 conceptos de balance aprobados. Ver Sección 5.1.
+✓ Confirmada
+2026
+Crédito oficial
+Fotografía y Diseño: Yamil Canaán — unificar en TODOS los materiales.
+✓ Confirmada
+2026
+Don Darío / doble propiedad
+Don Darío opera Cascadas El Paraíso Y Cabañas El Lince. Teléfono 272 262 0611 compartido. No es error.
+✓ Confirmada
+2026
+QR text universal
+'Escanea y planea tu visita' — excepto Centro Misionero: 'Escanea para informes y reservas de retiro'.
+✓ Confirmada
+2026
+Tagline Eco del Volcán
+Aprobado: 'Una noche bajo las estrellas del volcán' — SIN 'y el volcán'.
+✓ Confirmada
+2026
+Trípticos completados
+Los 7 trípticos están producidos y en revisión. Ver lista de correcciones aplicadas en doc de correcciones.
+✓ Confirmada
+2026
+Flyers completados
+Los 7 flyers están producidos y aprobados. Crédito unificado.
+✓ Confirmada
+
+8. Log de Actualizaciones
+Versión
+Fecha
+Cambios
+Autor
+1.0
+2025
+Creación inicial del documento.
+Yamil / Claude
+1.1
+2025
+Sección 9 agregada. Puerta del Cielo actualizada con color rojo #B03020.
+Yamil / Claude
+2.0
+Jun 2026
+Actualización completa: datos de los 7 centros, colores corregidos (paleta Brand Bible), crédito oficial aprobado, decisiones de Don Darío, QR texts, estado de producción de trípticos y flyers, notas de corrección aplicadas.
+Yamil / Claude
+
+— FIN DEL DOCUMENTO v2.0 —  ·  H. Ayuntamiento de La Perla 2026-2029  ·  visitalaperla.com

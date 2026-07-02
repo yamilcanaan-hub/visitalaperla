@@ -12,6 +12,7 @@ import Footer from '../components/sections/Footer';
 import SectionIntro from '../components/ui/SectionIntro';
 import ParallaxSection from '../components/sections/ParallaxSection';
 import { AnimatedGradientText } from '../components/ui/AnimatedGradientText';
+import SEO from '../components/ui/SEO';
 
 const Home = () => {
   const sectionProps = {
@@ -23,6 +24,7 @@ const Home = () => {
 
   return (
     <main className="relative font-sans overflow-x-clip bg-[#F5F0E8]">
+      <SEO />
       {/* Hero: Blue theme by default */}
       <div className="section-blue">
         <Hero

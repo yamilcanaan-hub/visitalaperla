@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Compass, MapPin, Sparkles, MessageSquare, Clock, ShieldAlert, Mountain, Home as HomeIcon, ArrowRight } from 'lucide-react';
 import { AnimatedGradientText } from '../components/ui/AnimatedGradientText';
 import Footer from '../components/sections/Footer';
+import SEO from '../components/ui/SEO';
 
 const experiencesData = [
   // 1. Cascadas el Paraíso
@@ -136,7 +137,7 @@ const experiencesData = [
     description: "Conquista la cima más alta de México en una expedición de alta montaña de nivel intermedio, guiada por expertos alpinistas certificados y con el mejor equipamiento de seguridad.",
     price: "$1,800 MXN",
     unit: "persona",
-    image: "/Imagenes/villaspico/panoramicavillas.jpg",
+    image: "/Imagenes/villaspico/villashero.webp",
     category: "villas-pico",
     duration: "1.5 Días",
     difficulty: "Difícil",
@@ -164,7 +165,7 @@ const experiencesData = [
     description: "Recorrido interpretativo de media montaña a través de espesos bosques de pino y oyamel, ideal para avistar aves nativas y respirar aire puro alpino.",
     price: "$120 MXN",
     unit: "persona",
-    image: encodeURI("/Imagenes/cabañaslince/centrolince.webp"),
+    image: encodeURI("/Imagenes/cabanaslince/centrolince.webp"),
     category: "lince",
     duration: "3 horas",
     difficulty: "Fácil",
@@ -177,7 +178,7 @@ const experiencesData = [
     description: "Reúnete junto a la fogata con una taza caliente de café de altura para escuchar leyendas y crónicas tradicionales relatadas por nativos de la montaña.",
     price: "$90 MXN",
     unit: "persona",
-    image: encodeURI("/Imagenes/cabañaslince/centrolince.webp"),
+    image: encodeURI("/Imagenes/cabanaslince/centrolince.webp"),
     category: "lince",
     duration: "2 horas",
     difficulty: "Fácil",
@@ -206,6 +207,12 @@ const ExperienciasPage = () => {
 
   return (
     <div className="bg-[#06457F] text-white min-h-screen pt-28 font-sans">
+      <SEO
+        title="Experiencias Únicas | La Perla"
+        description="Aventura, adrenalina y calma en La Perla, Veracruz: tirolesas, cabalgatas, observación de aves, cascadas de hielo y más experiencias únicas."
+        image={encodeURI("/Imagenes/Experiencias Unicas/mirador.webp")}
+        url="/experiencias"
+      />
       {/* Decorative Blur Backgrounds */}
       <div className="absolute top-0 left-1/4 w-[600px] h-[600px] bg-[#0474C4]/10 rounded-full filter blur-[150px] pointer-events-none" />
       <div className="absolute top-1/3 right-1/4 w-[600px] h-[600px] bg-[#A8C4EC]/10 rounded-full filter blur-[150px] pointer-events-none" />

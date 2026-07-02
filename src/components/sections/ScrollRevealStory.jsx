@@ -54,7 +54,7 @@ export const ScrollRevealStory = ({
 
   return (
     <section ref={containerRef} className="relative h-[800vh] bg-black">
-      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center">
+      <div className="sticky top-0 h-screen w-full overflow-hidden flex items-center justify-center isolate transform-gpu">
         {/* Background Image */}
         <motion.div 
           style={{ scale, opacity: bgOpacity }}

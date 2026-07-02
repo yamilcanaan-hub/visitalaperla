@@ -23,3 +23,10 @@ dist-ssr
 *.sln
 *.sw?
 .vercel
+
+# Respaldos locales de imágenes originales (no versionar)
+backups_originales
+
+# Configuración local de Claude Code (rutas específicas de esta máquina)
+.claude
+

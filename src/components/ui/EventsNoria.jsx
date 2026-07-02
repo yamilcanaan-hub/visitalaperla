@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion, useMotionValue, useTransform } from 'framer-motion';
+import { motion, useMotionValue, useTransform, useMotionValueEvent, AnimatePresence } from 'framer-motion';
 
 // Math helper to ensure positive modulo even for negative numbers
 const wrap = (val, max) => ((val % max) + max) % max;
@@ -35,17 +35,7 @@ const Card = ({ item, index, dragX, cardWidth, radius, totalWidth, palette }) =>
     return 1;
   });
 
-  const textOpacity = useTransform(d, (val) => {
-    const absD = Math.abs(val);
-    if (absD > cardWidth * 0.5) return 0;
-    return 1 - (absD / (cardWidth * 0.5));
-  });
 
-  const imageOpacity = useTransform(d, (val) => {
-    const absD = Math.abs(val);
-    if (absD > cardWidth * 0.5) return 1;
-    return (absD / (cardWidth * 0.5));
-  });
 
   const zIndex = useTransform(d, (val) => {
     const absD = Math.abs(val);
@@ -54,33 +44,12 @@ const Card = ({ item, index, dragX, cardWidth, radius, totalWidth, palette }) =>
 
   return (
     <motion.div
-      className="absolute top-10 md:top-20 left-1/2 -ml-[135px] md:-ml-[250px] w-[270px] h-[400px] md:w-[500px] md:h-[650px] rounded-[30px] md:rounded-[40px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] origin-center"
-      style={{ x, y, rotateZ, zIndex, opacity }}
+      className="absolute top-10 md:top-20 left-1/2 -ml-[135px] md:-ml-[250px] w-[270px] h-[320px] md:w-[500px] md:h-[500px] rounded-[30px] md:rounded-[40px] overflow-hidden shadow-[0_20px_50px_rgba(0,0,0,0.5)] origin-center isolate transform-gpu"
+      style={{ x, y, rotateZ, zIndex, opacity, willChange: "transform" }}
     >
-      {/* Photo Side */}
-      <motion.div className="absolute inset-0" style={{ opacity: imageOpacity }}>
+      {/* Photo Side Only */}
+      <motion.div className="absolute inset-0">
         <img loading="lazy" decoding="async" src={item.image} alt={item.title} className="w-full h-full object-cover pointer-events-none" />
-        <div className="absolute inset-0 bg-black/20 pointer-events-none" />
-      </motion.div>
-
-      {/* Text Side (using Pico dark) */}
-      <motion.div 
-        className="absolute inset-0  flex flex-col justify-center p-6 md:p-14"
-        style={{ opacity: textOpacity, backgroundColor: `var(--color-${palette}-dark)` }}
-      >
-        <div className="flex-1 flex flex-col justify-center text-center">
-          <h3 className="text-3xl md:text-5xl lg:text-6xl font-sans font-black text-white uppercase tracking-tighter leading-none mb-6">
-            {item.title}
-          </h3>
-          <p className="text-white/80 font-medium text-sm md:text-xl leading-relaxed mb-10">
-            {item.desc}
-          </p>
-          <div>
-             <button onClick={(e) => { e.stopPropagation(); document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' }); }} className="pointer-events-auto px-8 py-3 rounded-full  font-bold uppercase tracking-wider transition-colors shadow-2xl">
-               Cotizar Evento
-             </button>
-          </div>
-        </div>
       </motion.div>
     </motion.div>
   );
@@ -93,6 +62,13 @@ export const EventsNoria = ({ items = [], palette = 'pico' }) => {
   const [mousePos, setMousePos] = useState({ x: 0, y: 0 });
   const [isHovering, setIsHovering] = useState(false);
   const [isDragging, setIsDragging] = useState(false);
+  const [activeIndex, setActiveIndex] = useState(0);
+
+  useMotionValueEvent(dragX, "change", (latest) => {
+    if (items.length === 0) return;
+    const centerIndex = Math.round(-latest / dims.cardWidth);
+    setActiveIndex(wrap(centerIndex, items.length));
+  });
 
   useEffect(() => {
     const updateDimensions = () => {
@@ -127,7 +103,7 @@ export const EventsNoria = ({ items = [], palette = 'pico' }) => {
       <div 
         onMouseEnter={() => setIsHovering(true)}
         onMouseLeave={() => { setIsHovering(false); setIsDragging(false); }}
-        className="w-full relative h-[650px] md:h-[950px] overflow-hidden cursor-none select-none"
+        className="w-full relative h-[500px] md:h-[750px] overflow-hidden cursor-none select-none"
       >
         <motion.div
           drag="x"
@@ -158,6 +134,36 @@ export const EventsNoria = ({ items = [], palette = 'pico' }) => {
             />
           ))}
         </motion.div>
+      </div>
+
+      {/* Independent Info Box Below Noria */}
+      <div className="w-full relative -mt-[120px] md:-mt-[150px] z-[50] flex flex-col items-center justify-start pointer-events-none mb-10">
+        <div className="w-[220px] md:w-[320px] h-[150px] md:h-[180px] bg-white rounded-[30px] md:rounded-[40px] p-4 shadow-[0_20px_50px_rgba(0,0,0,0.15)] text-center flex flex-col items-center justify-center pointer-events-auto border border-gray-100">
+          <AnimatePresence mode="wait">
+            <motion.div 
+              key={activeIndex}
+              initial={{ opacity: 0, y: 5 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -5 }}
+              transition={{ duration: 0.2 }}
+              className="flex flex-col items-center justify-center w-full h-full"
+            >
+              <h3 className="text-lg md:text-2xl font-sans font-black uppercase tracking-tighter leading-none mb-2 text-slate-900">
+                {items[activeIndex]?.title}
+              </h3>
+              <p className="text-slate-600 font-medium text-[10px] md:text-xs leading-relaxed mb-4 mx-auto">
+                {items[activeIndex]?.desc}
+              </p>
+              <button 
+                onClick={(e) => { e.stopPropagation(); document.getElementById('reservar').scrollIntoView({ behavior: 'smooth' }); }} 
+                className="mt-auto px-6 py-2 rounded-full font-bold uppercase tracking-wider transition-transform hover:scale-105 shadow-md text-white text-[10px] md:text-xs"
+                style={{ backgroundColor: `var(--color-${palette}-primary)` }}
+              >
+                {items[activeIndex]?.buttonText || "Reservar"}
+              </button>
+            </motion.div>
+          </AnimatePresence>
+        </div>
       </div>
 
       {isHovering && (

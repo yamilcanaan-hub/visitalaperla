@@ -1,0 +1,318 @@
+MUNICIPIO DE LA PERLA, VERACRUZ
+El Portal de las Nubes
+MANUAL DE TRÍPTICOS
+Versión 2.1  ·  Junio 2026  ·  Responsable: Roberto Yamil Morales Canaán
+Este documento contiene la guía de producción y los textos finales listos para pegar en InDesign para los 7 trípticos de la campaña.
+⚠ Antes de imprimir: verificar que el código postal diga C.P. 94150. Error recurrente: 'Mexic o45678'. No debe aparecer en ningún archivo.
+
+1. Los 6 paneles del tríptico
+Cada panel tiene UNA sola misión. La Portada engancha; el Tesoro convence. Si esos dos están bien, el tríptico funciona.
+
+CARA EXTERIOR
+Misión de cada panel
+P1 PORTADA ★
+Lo primero que ve el lector. 2 segundos para enamorar. Foto a sangre del tesoro. Nombre grande (Cormorant Garamond). Tagline del centro. Lema paraguas discreto arriba. Color identidad como marco.
+P5 CONTACTO
+Todo lo necesario para visitar o reservar. Dirección con C.P. 94150. Teléfono. Correo. QR. Nota de acceso si aplica.
+P6 CIERRE
+El cierre emotivo. Una frase que se llevan. 'Parte de El Portal de las Nubes.' Escudo municipal siempre presente aquí.
+CARA INTERIOR
+Misión de cada panel
+P2 TESORO ★
+El golpe emocional. Lo que hace ÚNICO al lugar. Foto del tesoro. Frase potente en cursiva. Párrafo breve. Nada más.
+P3 EXPERIENCIA
+Qué se vive y se hace. Lenguaje emotivo, no lista de servicios. 1-2 fotos de apoyo.
+P4 PRÁCTICO
+Lo útil para decidir. Para quién. Cuándo venir. Cómo llegar. Precio y capacidad.
+
+2. Reglas de diseño
+Regla
+Detalle
+Aire
+Márgenes mínimo 12-15 mm. Una sola foto protagonista por panel. Menos texto siempre gana.
+Tipografía
+Cormorant Garamond: títulos, taglines, frases emotivas. Montserrat: cuerpo, datos, contacto.
+Color
+Texto oscuro sobre fondos claros. Texto crema #F4EEE2 sobre fondos oscuros. NUNCA texto de color sobre otro color.
+Constantes
+Lema 'El Portal de las Nubes' en portada (discreto). Tagline del centro en portada. Escudo municipal en P6. C.P. 94150. Crédito: Fotografía y Diseño: Yamil Canaán.
+
+3. Los 7 trípticos — Textos finales
+⚠ Los textos están listos para copiar y pegar. Las indicaciones en cursiva son guía de diseño — no se imprimen.
+
+3.1. Camino de Guadalupe
+Paleta de color
+#1C6E6E — Teal
+#D9A526 — Dorado acento
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Camino de Guadalupe
+TAGLINE: Donde la fe se encuentra con la naturaleza.
+Foto a sangre: una plaza del Camino o la Virgen con el valle de fondo.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Av. Rodolfo Lozada Vallejo s/n, Col. Centro, C.P. 94150, La Perla, Veracruz.
+TEL: 272 106 7176
+WEB: caminodeguadalupe.org
+QR: Escanea y planea tu visita.
+P6 CIERRE
+México: vuelve a encontrarte. México: sé tú mismo.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+17 plazas, un solo camino: el de tu reencuentro.
+
+El Camino de Guadalupe es un recorrido de fe que atraviesa La Perla a través de 17 plazas al aire libre. Aquí la devoción se vuelve paisaje: cada plaza es un alto para caminar, rezar y contemplar la montaña. No hay un orden ni un final: visitas la plaza que tu corazón te pida.
+P3 EXPERIENCIA
+Recorre el Camino a tu ritmo: caminando, en bici, a caballo o en auto. El recorrido completo son 100 km y hasta 1,800 m de ascenso, que puedes hacer en uno o varios días. Cada tramo regala una vista distinta de la sierra de La Perla.
+P4 PRÁCTICO
+PARA QUIÉN: Para todos — peregrinos, familias y viajeros que buscan naturaleza y silencio.
+CUÁNDO VENIR: Todo el año. En primavera el Pico se ve despejado; en temporada fría, la niebla viste la sierra.
+QUÉ LLEVAR: Botas, ropa abrigadora, sombrero, agua. Apoyo en Google Maps.
+ACCESO: La Perla es tu punto de partida. Acceso libre y gratuito.
+
+📌 Plantilla maestra: este tríptico define el estándar visual para los demás.
+📌 PENDIENTE: confirmar los nombres de las 17 plazas para posible versión con mapa.
+
+3.2. Villas Puerta del Cielo
+Paleta de color
+#2C4A6E — Indigo
+#8B2515 — Rojo techos (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Villas Puerta del Cielo
+TAGLINE: Donde la tierra toca las nubes.
+Foto a sangre: EL amanecer sobre la cama de nubes. Indigo dominante, rojo solo como firma.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Camino al Volcán S/N, San Miguel Pilancón, La Perla, Veracruz, C.P. 94150.
+TEL: 272 234 2043
+CORREO: contacto.villas.puertadelcielo@gmail.com
+WEB: visitalaperla.com
+QR: Escanea y planea tu visita.
+P6 CIERRE
+Hay amaneceres que se ven una vez. Y hay uno que querrás ver toda la vida.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+Despierta por encima de las nubes.
+
+A 3,400 metros, el amanecer no se mira hacia arriba: se mira hacia abajo. El sol nace sobre un mar de nubes que cubre el valle, y por unos minutos el mundo entero queda a tus pies. Es el lugar donde muchos se han pedido matrimonio, y donde otros vuelven cada año solo por volver a verlo.
+P3 EXPERIENCIA
+Hospédate en cabañas con vista al Pico de Orizaba y come en el restaurante de montaña. Lánzate en tirolesa, cruza el puente tibetano, pasea a caballo o cosecha tu propia papa y cocínala. Una experiencia para parejas y familias que conecta con las emociones.
+P4 PRÁCTICO
+PARA QUIÉN: Parejas y familias. Quien busca el amanecer más memorable de su vida.
+CUÁNDO VENIR: Todo el año. El restaurante ofrece buffet los fines de semana.
+BUENO SABER: Restaurante hasta 500 personas. Rango $$.
+
+📌 Ver Base de Datos Sec. 5.1 para estrategia de balance rojo/azul (Conceptos A, B, C).
+
+3.3. Villas Pico de Orizaba
+Paleta de color
+#2F5D3A — Verde bosque
+#C47820 — Naranja montaña (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Villas Pico de Orizaba
+TAGLINE: Tu casa en la montaña.
+Foto a sangre: el centro entre la niebla con sus luces encendidas.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Predio Loma Panda, La Perla, Veracruz, C.P. 94150.
+TEL: 272 722 1953
+WEB: villaspicodeorizaba.com
+QR: Escanea y planea tu visita.
+P6 CIERRE
+La montaña es de todos. Pero aquí, es tu casa.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+El primero. El más grande. Tu casa en la montaña.
+
+Villas Pico de Orizaba es el centro ecoturístico más establecido y reconocido de La Perla. Aquí no se improvisa: años de trayectoria se sienten en cada detalle, desde sus 27 cabañas hasta su restaurante. La experiencia de un hotel de montaña, con el alma de la sierra.
+P3 EXPERIENCIA
+Hospédate en una de sus 27 cabañas y disfruta el restaurante buffet. Lánzate en tirolesa, recorre los puentes colgantes, pasea a caballo, anda en bicicleta de montaña o sube al mirador del valle. Guías locales certificados te acompañan en los recorridos.
+P4 PRÁCTICO
+PARA QUIÉN: Todo público. Familias, grupos y aventureros que quieren la opción más completa.
+CUÁNDO VENIR: Todo el año. Mágico cuando baja la niebla.
+BUENO SABER: 27 cabañas. Rango $$. 98% recomendado — más de 1,400 opiniones.
+
+📌 CASO ESPECIAL: Villas Pico tiene logo, lema y paleta propios. Respetar siempre su identidad. Usar su logo en portada.
+
+3.4. Cascadas El Paraíso
+Paleta de color
+#5E3A5C — Ciruela
+#1A8A9E — Turquesa agua (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Cascadas El Paraíso
+TAGLINE: El secreto mejor guardado de Veracruz.
+Foto a sangre: las cascadas y el jardín de hortensias en todo su esplendor.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Chilapa, La Perla, Veracruz, C.P. 94150.
+TEL: 272 262 0611
+CORREO: cascadaselparaiso@gmail.com
+WEB: visitalaperla.com
+QR: Escanea y planea tu visita.
+P6 CIERRE
+Algunos paraísos están lejos. Este solo estaba escondido.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+Cruza el sendero. Del otro lado te espera el paraíso.
+
+Después de un breve sendero aparece un oasis escondido: un jardín de ensueño con cascadas, pozas de agua clara, hortensias y un comedor sobre el agua. Aquí solo se escucha el agua caer y el canto de los pájaros. El lugar para respirar hondo y dejar el mundo atrás.
+P3 EXPERIENCIA
+Pasa el día entre biopiscinas, cascadas y pozas. Come en el restaurante con vista al agua y prueba la trucha que tú mismo eliges de su criadero. Recorre los jardines, observa aves o sal a cabalgar. También puedes quedarte a dormir en una de sus cabañas.
+P4 PRÁCTICO
+PARA QUIÉN: Familias y quien busca paz y naturaleza. El lugar ideal para venir solo a comer y descansar.
+CUÁNDO VENIR: Todo el año. La trucha es de temporada — preguntar disponibilidad.
+BUENO SABER: 3 cabañas. Rango $$. 100% recomendado.
+
+📌 Propietario: Don Darío. Opera también Cabañas El Lince. El teléfono 272 262 0611 es compartido — correcto.
+
+3.5. Cabañas El Lince
+Paleta de color
+#3A3A42 — Gris volcán
+#4A6A8A — Azul glaciar (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Cabañas El Lince
+TAGLINE: Donde el volcán se toca con las manos.
+Foto a sangre: el Pico de Orizaba enorme, justo detrás de una cabaña.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Potrero Nuevo, La Perla, Veracruz, C.P. 94150.
+TEL: 272 262 0611
+WEB: visitalaperla.com
+QR: Escanea y planea tu visita.
+P6 CIERRE
+Hay vistas que se miran de lejos. Y una que casi puedes tocar.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+Nunca habías visto el Pico tan de cerca.
+
+En el punto más alto y alejado de La Perla, El Lince regala la vista más cercana y despejada del Pico de Orizaba que existe. Despiertas, abres la puerta de tu cabaña y ahí está el volcán gigantesco, iluminándose con el sol, tan cerca que parece que lo tocas. La recompensa de quien se atreve a llegar lejos.
+P3 EXPERIENCIA
+Hospédate en una de sus 4 cabañas y come en el restaurante. Sal a caballo rumbo al volcán, sube al mirador del valle o acampa bajo las estrellas. De noche, el valle de Orizaba se enciende a lo lejos como un manto de luces.
+P4 PRÁCTICO
+PARA QUIÉN: Aventureros. Quien busca la experiencia más cruda y cercana al volcán.
+CÓMO LLEGAR: A unas 2 horas del palacio municipal, en Potrero Nuevo. Camino difícil (camioneta alta). Al reservar, los dueños coordinan para subirte. El esfuerzo es parte de la aventura.
+BUENO SABER: 4 cabañas (2 grandes + 2 chicas). Rango $$.
+
+📌 Propietario: Don Darío. Opera también Cascadas El Paraíso. El teléfono 272 262 0611 es compartido — correcto, no es error.
+
+3.6. Villas Eco del Volcán
+Paleta de color
+#3D2C5A — Morado cosmos
+#8B9FCC — Azul pizarra (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Villas Eco del Volcán
+TAGLINE: Una noche bajo las estrellas del volcán.
+Foto a sangre: el cielo estrellado o la mesa para cenar bajo las estrellas.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: San Miguel Chinela, La Perla, Veracruz, C.P. 94150.
+TEL: 272 106 7176
+WEB: visitalaperla.com (PENDIENTE de construir)
+QR: Escanea y planea tu visita.
+P6 CIERRE
+Hay noches para dormir. Y noches para mirar el cielo.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+Cena bajo un cielo lleno de estrellas.
+
+A 3,600 metros, cuando cae la noche, el cielo se enciende. Una mesa para dos bajo las estrellas, un mirador con forma de corazón que enmarca el Pico, y las luces del valle de Orizaba parpadeando a lo lejos. El refugio más nuevo de La Perla, hecho para la velada que no se olvida.
+P3 EXPERIENCIA
+Hospédate en una de sus cabañas nuevas — una familiar y dos para glamping — y cena en el restaurante. Asómate al mirador con corazón, sal a pasear a caballo y termina la noche contemplando las estrellas. Un lugar íntimo, tranquilo y recién estrenado.
+P4 PRÁCTICO
+PARA QUIÉN: Parejas que buscan una velada íntima. Quien valora lo nuevo y lo tranquilo.
+CUÁNDO VENIR: Todo el año. Las noches despejadas son las mejores para el cielo estrellado.
+CÓMO LLEGAR: Arriba de Villas Pico, acceso algo difícil — parte de su encanto. Rango $$. 3 cabañas.
+
+📌 Propietario: Eliseo.
+📌 Página web PENDIENTE de construir.
+📌 Tagline aprobado y definitivo: 'Una noche bajo las estrellas del volcán' — sin 'y el volcán'.
+
+3.7. Centro Misionero San Rafael Guízar y Valencia
+Paleta de color
+#4A7FA5 — Azul medio
+#C8B89A — Beige piedra (acento)
+
+📄 CARA EXTERIOR
+P1 PORTADA ★
+NOMBRE: Centro Misionero San Rafael Guízar y Valencia
+TAGLINE: Un alto en el camino para el alma.
+Foto a sangre: la capilla abierta al valle, o la Virgen sobre el mar de nubes.
+Lema paraguas arriba, discreto: El Portal de las Nubes
+P5 CONTACTO
+DIRECCIÓN: Chilapa, La Perla, Veracruz, C.P. 94150.
+TEL: 272 106 7176
+WEB: centromisionero.org
+QR: Escanea para informes y reservas de retiro.
+P6 CIERRE
+El camino cansa el cuerpo. Aquí descansa el alma.
+Parte de El Portal de las Nubes. | Escudo municipal.
+
+📖 CARA INTERIOR
+P2 TESORO ★
+Un lugar para reencontrarte contigo y con Dios.
+
+Más que un hospedaje, el Centro Misionero es una casa de retiros frente a una vista sobrecogedora del valle. Una capilla abierta a la montaña, jardines para caminar en silencio, espacios de oración. Aquí el ruido del mundo se queda afuera y el alma encuentra descanso.
+P3 EXPERIENCIA
+Un espacio para retiros espirituales, cursos y formación, con hospedaje hasta para 155 personas. Cuenta con capilla, jardines, miradores al valle y espacios de oración. También recibe campamentos y grupos religiosos. Un lugar pensado para encontrarse con lo trascendente.
+P4 PRÁCTICO
+PARA QUIÉN: Peregrinos, grupos religiosos, retiros y quien busque paz espiritual.
+CAPACIDAD: Hospedaje hasta 155 personas. Auditorio 160 pax. Comedor 80 pax.
+HORARIO: Lun–Vie 8:00–18:00, Sáb 8:00–13:00, cerrado domingos. Retiros: reservación previa.
+BUENO SABER: En Chilapa, cerca de Cascadas El Paraíso.
+
+📌 Administrado por los Legionarios de Cristo. Todo el material debe ser sobrio y reverente.
+📌 SIN lenguaje comercial en ningún elemento — incluyendo el QR.
+📌 QR text especial aprobado: 'Escanea para informes y reservas de retiro' (diferente al estándar de campaña).
+📌 Horarios oficiales PENDIENTES de confirmar.
+📌 Página web PENDIENTE de construir.
+
+4. Estado de producción y pendientes
+Centro
+Estado
+Pendientes
+Camino de Guadalupe
+✓ Completo
+Confirmar nombres de 17 plazas
+Villas Puerta del Cielo
+✓ Completo
+—
+Villas Pico de Orizaba
+✓ Completo
+—
+Cascadas El Paraíso
+✓ Completo
+—
+Cabañas El Lince
+✓ Completo
+—
+Villas Eco del Volcán
+✓ Completo
+Web pendiente de construir
+Centro Misionero
+✓ Completo
+Horarios oficiales y web pendientes
+
+— FIN DEL MANUAL DE TRÍPTICOS v2.1 —  ·  H. Ayuntamiento de La Perla 2026-2029  ·  visitalaperla.com  ·  Fotografía y Diseño: Yamil Canaán

@@ -28,13 +28,18 @@ const Counter = ({ from, to, isFloat }) => {
   return <>{count}</>;
 };
 
-export const AnimatedCounterBlock = ({ stats = [], bgColorClass = "bg-brand-dark" }) => {
+export const AnimatedCounterBlock = ({ stats = [], bgColorClass = "bg-brand-dark", accentColorClass = "text-white/70", title = null }) => {
   return (
     <section className={`py-32 ${bgColorClass} border-y border-white/10`}>
       <div className="max-w-7xl mx-auto px-6">
+        {title && (
+          <div className="text-center mb-16">
+            <h3 className="text-sm md:text-base font-black uppercase tracking-[0.3em] text-white/80">{title}</h3>
+          </div>
+        )}
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 lg:gap-8">
           {stats.map((stat, i) => (
-            <StatItem key={i} {...stat} />
+            <StatItem key={i} {...stat} accentColorClass={accentColorClass} />
           ))}
         </div>
       </div>
@@ -42,14 +47,14 @@ export const AnimatedCounterBlock = ({ stats = [], bgColorClass = "bg-brand-dark
   );
 };
 
-const StatItem = ({ value, suffix, label }) => {
+const StatItem = ({ value, suffix, label, accentColorClass }) => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
   const isFloat = String(value).includes('.');
 
   return (
     <div ref={ref} className="text-center group">
-      <div className="text-5xl sm:text-6xl lg:text-7xl font-sans font-black text-white mb-2 flex items-baseline justify-center">
+      <div className="text-6xl sm:text-7xl lg:text-8xl font-sans font-black text-white mb-2 flex items-baseline justify-center drop-shadow-lg">
         <motion.span
           initial={{ opacity: 0 }}
           animate={isInView ? { opacity: 1 } : {}}
@@ -59,7 +64,7 @@ const StatItem = ({ value, suffix, label }) => {
             <Counter from={0} to={parseFloat(value)} isFloat={isFloat} />
           ) : 0}
         </motion.span>
-        <span className="text-2xl sm:text-3xl lg:text-4xl text-white/70 ml-1 font-sans font-bold">{suffix.trim()}</span>
+        <span className={`text-3xl sm:text-4xl lg:text-5xl ml-1 font-sans font-bold ${accentColorClass}`}>{suffix.trim()}</span>
       </div>
       <p className="text-white/60 text-[10px] sm:text-xs font-black uppercase tracking-[0.4em] font-sans group-hover:text-white transition-colors">
         {label}

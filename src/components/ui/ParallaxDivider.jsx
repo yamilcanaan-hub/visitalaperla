@@ -30,7 +30,6 @@ const ParallaxDivider = ({ image, children }) => {
           loading="lazy"
         />
       </motion.div>
-      <div className="absolute inset-0 bg-black/25 z-10" />
       {children && (
         <div className="absolute inset-0 z-20 flex items-center justify-center">
           {children}
