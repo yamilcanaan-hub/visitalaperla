@@ -343,7 +343,9 @@ const VillasEcoVolcan = () => {
       {/* 11. White Separator Section */}
       <section className="py-24 bg-[var(--color-eco-bone)] px-6 text-center relative z-10">
         <div className="container mx-auto max-w-4xl">
-           <h2 className="text-4xl md:text-5xl font-sans font-black text-[var(--color-eco-dark)] mb-6 uppercase tracking-tighter">Para Quién</h2>
+           <span className="text-[var(--color-eco-primary)] font-bold uppercase tracking-[0.4em] text-[10px] mb-4 block">Tu Refugio Ideal</span>
+           <h2 className="text-4xl md:text-5xl font-sans font-black text-[var(--color-eco-dark)] mb-6 uppercase italic tracking-tighter">Para <AnimatedGradientText colorFrom="var(--color-eco-primary)" colorTo="var(--color-eco-light)">Quién</AnimatedGradientText></h2>
+           <div className="w-16 h-1 bg-[var(--color-eco-primary)]/20 mx-auto mb-8" />
            <p className="text-xl text-[var(--color-eco-dark)]/80 leading-relaxed font-medium">
               Para quien valora lo nuevo, lo íntimo y lo tranquilo. Familias, grupos y parejas buscando conectar con la montaña y el cielo estrellado.
            </p>
