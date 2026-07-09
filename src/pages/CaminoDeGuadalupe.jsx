@@ -37,7 +37,7 @@ const CaminoDeGuadalupe = () => {
     e.preventDefault();
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
-    const phone = "5212721067176";
+    const phone = "5215578875134";
     const text = `¡Hola Camino de Guadalupe! ⛰️\n\nMe gustaría solicitar información para una visita:\n\n👤 *Nombre:* ${data.name}\n👥 *Personas:* ${data.guests}\n📅 *Fecha estimada:* ${data.date}\n\n¡Muchas gracias!`;
     window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
   };
@@ -294,7 +294,7 @@ const CaminoDeGuadalupe = () => {
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
             <motion.div {...revealProps} className="bg-white/15 backdrop-blur-md border border-white/20 p-8 lg:p-16 rounded-[40px] shadow-2xl text-white">
-              <h2 className="text-5xl lg:text-6xl font-sans font-black uppercase tracking-tighter leading-none mb-10 text-center">Inicia tu <span className="text-[#d4af37]">Peregrinaje</span></h2>
+              <h2 className="text-3xl sm:text-5xl lg:text-6xl font-sans font-black uppercase tracking-tighter leading-none mb-10 text-center">Inicia tu <span className="text-[#d4af37]">Peregrinaje</span></h2>
               
               <form onSubmit={sendWhatsApp} className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 mb-12">
                 <div className="space-y-2">
@@ -318,7 +318,7 @@ const CaminoDeGuadalupe = () => {
               <div className="grid grid-cols-1 md:grid-cols-3 gap-8 pt-10 border-t border-white/10">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-[var(--color-nature-accent)]"><Phone size={18} /></div>
-                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Llámanos</p><p className="text-xs font-bold">272 106 7176</p></div>
+                  <div><p className="text-[8px] uppercase tracking-tighter opacity-50 font-bold">Llámanos</p><p className="text-xs font-bold">+52 55 7887 5134</p></div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 bg-white/10 rounded-full flex items-center justify-center text-[var(--color-nature-accent)]"><Mail size={18} /></div>
@@ -335,7 +335,7 @@ const CaminoDeGuadalupe = () => {
       </section>
 
       {/* 14. Custom Footer */}
-      <TouristFooter centerName="Camino de Guadalupe" paletteCategory="nature" />
+      <TouristFooter centerName="Camino de Guadalupe" paletteCategory="nature" phoneNumber="+52 55 7887 5134" />
     </main>
   );
 };

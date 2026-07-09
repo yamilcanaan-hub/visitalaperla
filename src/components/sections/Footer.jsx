@@ -109,7 +109,7 @@ const Footer = () => {
                   hidden: { y: "100%" },
                   show: { y: "0%", transition: { duration: 1, ease: [0.16, 1, 0.3, 1] } }
                 }}
-                className="text-[12.5vw] leading-[0.8] font-sans font-black text-white uppercase tracking-normal"
+                className="text-[9vw] lg:text-[10.5vw] leading-[0.8] font-sans font-black text-white uppercase tracking-normal"
               >
                 {letter === " " ? "\u00A0" : letter}
               </motion.span>

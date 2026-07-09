@@ -431,7 +431,7 @@ const CascadasParaiso = () => {
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
             <motion.div {...revealProps} className="bg-white/5 backdrop-blur-3xl border border-white/10 p-8 lg:p-16 rounded-[40px] shadow-2xl text-white">
-              <h2 className="text-5xl lg:text-6xl font-serif font-black uppercase mb-10 text-center">Asegura tu <AnimatedGradientText colorFrom="var(--color-luxury-primary)" colorTo="var(--color-luxury-light)">Experiencia</AnimatedGradientText></h2>
+              <h2 className="text-3xl sm:text-5xl lg:text-6xl font-serif font-black uppercase mb-10 text-center">Asegura tu <AnimatedGradientText colorFrom="var(--color-luxury-primary)" colorTo="var(--color-luxury-light)">Experiencia</AnimatedGradientText></h2>
               
               <form onSubmit={sendWhatsApp} className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 mb-12">
                 <div className="space-y-2">

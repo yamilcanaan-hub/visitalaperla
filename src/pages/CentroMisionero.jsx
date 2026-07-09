@@ -84,7 +84,7 @@ const CentroMisionero = () => {
     e.preventDefault();
     const formData = new FormData(e.target);
     const data = Object.fromEntries(formData);
-    const phone = "5212721067176"; 
+    const phone = "5215578875134";
     const text = `¡Hola Centro Misionero! 🕊️\n\nMe gustaría solicitar información sobre reservaciones de retiro:\n\n👤 *Nombre:* ${data.name}\n📅 *Fechas:* ${data.date}\n👥 *Grupo:* ${data.guests} personas\n\n¡Muchas gracias!`;
     window.open(`https://wa.me/${phone}?text=${encodeURIComponent(text)}`, '_blank');
   };
@@ -262,7 +262,7 @@ const CentroMisionero = () => {
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl mx-auto">
             <motion.div {...revealProps} className="bg-white/5 backdrop-blur-3xl border border-[var(--color-misionero-accent)]/20 p-8 lg:p-16 rounded-[40px] shadow-2xl text-white">
-              <h2 className="text-4xl lg:text-5xl font-serif font-black uppercase tracking-widest mb-10 text-center">Informes y <AnimatedGradientText colorFrom="var(--color-misionero-accent)" colorTo="var(--color-misionero-light)">Reservas de Retiro</AnimatedGradientText></h2>
+              <h2 className="text-2xl sm:text-4xl lg:text-5xl font-serif font-black uppercase tracking-widest mb-10 text-center">Informes y <AnimatedGradientText colorFrom="var(--color-misionero-accent)" colorTo="var(--color-misionero-light)">Reservas de Retiro</AnimatedGradientText></h2>
               
               <form onSubmit={sendWhatsApp} className="grid grid-cols-1 md:grid-cols-2 gap-8 relative z-10 mb-12">
                 <div className="space-y-2">
@@ -285,7 +285,7 @@ const CentroMisionero = () => {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-10 border-t border-[var(--color-misionero-accent)]/30">
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 border border-[var(--color-misionero-accent)]/50 rounded-full flex items-center justify-center text-[var(--color-misionero-accent)]"><Phone size={18} /></div>
-                  <div><p className="text-[8px] uppercase tracking-widest opacity-70 font-bold">Llámanos</p><p className="text-sm font-serif">272 106 7176</p></div>
+                  <div><p className="text-[8px] uppercase tracking-widest opacity-70 font-bold">Llámanos</p><p className="text-sm font-serif">+52 55 7887 5134</p></div>
                 </div>
                 <div className="flex items-center gap-4">
                   <div className="w-10 h-10 border border-[var(--color-misionero-accent)]/50 rounded-full flex items-center justify-center text-[var(--color-misionero-accent)]"><MapPin size={18} /></div>
@@ -297,7 +297,7 @@ const CentroMisionero = () => {
         </div>
       </section>
 
-      <TouristFooter centerName="Centro Misionero" paletteCategory="misionero" />
+      <TouristFooter centerName="Centro Misionero" paletteCategory="misionero" phoneNumber="+52 55 7887 5134" />
       */}
     </main>
   );

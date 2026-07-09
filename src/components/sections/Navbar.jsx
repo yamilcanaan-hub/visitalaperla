@@ -33,6 +33,11 @@ const Navbar = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
+  useEffect(() => {
+    document.body.style.overflow = isMobileMenuOpen ? 'hidden' : '';
+    return () => { document.body.style.overflow = ''; };
+  }, [isMobileMenuOpen]);
+
   const links = [
     { name: 'Destinos Turísticos', href: '/#destinos' },
     { name: 'Experiencias Únicas', href: '/#experiencias' },
@@ -105,34 +110,67 @@ const Navbar = () => {
       <AnimatePresence>
         {isMobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, backdropFilter: 'blur(0px)' }}
-            animate={{ opacity: 1, backdropFilter: 'blur(20px)' }}
-            exit={{ opacity: 0, backdropFilter: 'blur(0px)' }}
-            className="fixed inset-0 z-[60] bg-brand-dark/95 flex flex-col items-center justify-center gap-10"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.3 }}
+            className="fixed inset-0 z-[60] bg-brand-dark flex flex-col overflow-y-auto"
           >
-            <button 
-              onClick={() => setIsMobileMenuOpen(false)} 
-              className="absolute top-10 right-10 text-white p-4 hover:bg-white/10 rounded-full transition-colors"
-              aria-label="Cerrar menú de navegación"
+            {/* Header del menú */}
+            <div className="flex items-center justify-between px-6 pt-6 pb-4">
+              <div className="flex items-center gap-3">
+                <img src="/logo.webp" alt="Logo La Perla" width="192" height="192" className="w-11 h-11 object-contain" />
+                <div className="flex flex-col">
+                  <span className="font-black uppercase tracking-tighter italic leading-none text-white text-lg">La Perla</span>
+                  <span className="text-[8px] font-black uppercase tracking-[0.4em] text-brand-light mt-1">Portal de las Nubes</span>
+                </div>
+              </div>
+              <button
+                onClick={() => setIsMobileMenuOpen(false)}
+                className="text-white p-3 bg-white/5 hover:bg-white/15 border border-white/10 rounded-full transition-colors"
+                aria-label="Cerrar menú de navegación"
+              >
+                <X className="w-6 h-6" />
+              </button>
+            </div>
+
+            {/* Links */}
+            <nav className="flex-1 flex flex-col justify-center px-6">
+              {links.map((link, i) => {
+                const isActive = activeSection === link.href.split('#')[1];
+                return (
+                  <motion.a
+                    key={link.name}
+                    initial={{ opacity: 0, x: -24 }}
+                    animate={{ opacity: 1, x: 0 }}
+                    transition={{ delay: 0.08 + i * 0.06, duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
+                    href={link.href}
+                    className={`group flex items-baseline gap-4 py-4 border-b border-white/10 transition-colors ${isActive ? 'text-brand-light' : 'text-white active:text-brand-light'}`}
+                    onClick={() => setIsMobileMenuOpen(false)}
+                  >
+                    <span className={`text-[10px] font-black tabular-nums tracking-widest ${isActive ? 'text-brand-light' : 'text-brand-light/50'}`}>
+                      {String(i + 1).padStart(2, '0')}
+                    </span>
+                    <span className="text-[clamp(1.35rem,6vw,2rem)] font-sans font-black uppercase tracking-tight leading-none whitespace-nowrap">
+                      {link.name}
+                    </span>
+                  </motion.a>
+                );
+              })}
+            </nav>
+
+            {/* Pie del menú */}
+            <motion.div
+              initial={{ opacity: 0 }}
+              animate={{ opacity: 1 }}
+              transition={{ delay: 0.5 }}
+              className="px-6 pb-8 pt-6 flex items-center justify-between gap-4"
             >
-              <X className="w-10 h-10" />
-            </button>
-            {links.map((link, i) => {
-              const isActive = activeSection === link.href.split('#')[1];
-              return (
-                <motion.a 
-                  key={link.name} 
-                  initial={{ opacity: 0, y: 20 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  transition={{ delay: i * 0.1 }}
-                  href={link.href} 
-                  className={`text-4xl font-sans font-black uppercase tracking-tighter transition-colors ${isActive ? 'text-brand-light' : 'text-white hover:text-brand-light'}`}
-                  onClick={() => setIsMobileMenuOpen(false)}
-                >
-                  {link.name}
-                </motion.a>
-              );
-            })}
+              <a href="tel:+522721067176" className="text-white/70 text-xs font-bold tracking-wide hover:text-white transition-colors">
+                +52 272 106 7176
+              </a>
+              <span className="text-brand-light/60 text-[9px] font-black uppercase tracking-[0.35em]">La Perla · Veracruz</span>
+            </motion.div>
           </motion.div>
         )}
       </AnimatePresence>

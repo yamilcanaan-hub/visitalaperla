@@ -2,7 +2,7 @@ import React from 'react';
 import { Facebook, Instagram, Mail, MapPin, Phone } from 'lucide-react';
 import { motion } from 'framer-motion';
 
-const TouristFooter = ({ centerName, paletteCategory }) => {
+const TouristFooter = ({ centerName, paletteCategory, phoneNumber = '+52 272 722 1953' }) => {
   const brandName = "VISITA LA PERLA".split("");
   
   const baseColor = `var(--color-${paletteCategory}-primary)`;
@@ -66,7 +66,7 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
               </li>
               <li className="flex items-center gap-3 text-white font-black text-lg">
                 <Phone className="w-4 h-4 shrink-0" style={{ color: lightColor }} />
-                <a href="tel:+522727221953" className="hover:opacity-80 transition-opacity">+52 272 722 1953</a>
+                <a href={`tel:${phoneNumber.replace(/\s/g, '')}`} className="hover:opacity-80 transition-opacity">{phoneNumber}</a>
               </li>
               <li className="flex items-center gap-3 text-white/80 font-bold">
                 <Mail className="w-4 h-4 shrink-0" style={{ color: lightColor }} />
@@ -105,7 +105,7 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
             hidden: {},
             show: { transition: { staggerChildren: 0.04, delayChildren: 0.1 } }
           }}
-          className="flex justify-center w-full flex-wrap"
+          className="flex justify-center w-full"
         >
           {brandName.map((letter, i) => (
             <span key={i} className="overflow-hidden inline-flex" style={{ paddingBottom: '0.05em' }}>
@@ -114,7 +114,7 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
                   hidden: { y: "100%" },
                   show: { y: "0%", transition: { duration: 1, ease: [0.16, 1, 0.3, 1] } }
                 }}
-                className="text-[10vw] leading-[0.8] font-sans font-black text-white uppercase tracking-normal"
+                className="text-[9vw] lg:text-[10.5vw] leading-[0.8] font-sans font-black text-white uppercase tracking-normal"
               >
                 {letter === " " ? "\u00A0" : letter}
               </motion.span>
