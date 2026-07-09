@@ -11,7 +11,7 @@ const Attractions = () => {
     <section id="destinos" className="w-full bg-[#F5F0E8] overflow-hidden py-32">
       <div className="max-w-7xl mx-auto px-6 mb-20 text-center">
         <span className="text-brand-primary/60 font-black uppercase tracking-[0.5em] text-xs mb-4 block">Explora lo increíble</span>
-        <h2 className="text-6xl lg:text-8xl font-sans font-black text-brand-dark tracking-tighter leading-none mb-8 uppercase">
+        <h2 className="text-[2.6rem] sm:text-6xl lg:text-8xl font-sans font-black text-brand-dark tracking-tighter leading-none mb-8 uppercase">
           Destinos <span className="text-brand-primary italic">Turísticos</span>
         </h2>
         <div className="w-20 h-1 bg-brand-primary mx-auto mb-16" />

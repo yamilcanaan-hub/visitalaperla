@@ -191,7 +191,8 @@ const CascadasParaiso = () => {
       </section>
 
       {/* 3. Sticky Video Scroll (Parallax Cards) */}
-      <StickyVideoScroll 
+      <StickyVideoScroll
+        palette="luxury"
         items={[
           {
             src: encodeURI("/videos/cascadas el paraiso/Cascadaselparaiso1.mp4"),

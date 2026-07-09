@@ -178,7 +178,8 @@ const VillasEcoVolcan = () => {
       </section>
 
       {/* 3. Sticky Video Scroll (Parallax Cards) - USING DUMMY VIDEOS */}
-      <StickyVideoScroll 
+      <StickyVideoScroll
+        palette="eco"
         items={[
           {
             src: encodeURI("/videos/Villas Eco del Volcan/v1.mp4"),

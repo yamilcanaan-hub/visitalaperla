@@ -12,9 +12,9 @@ const SectionIntro = ({ tag, title, subtitle, description, id }) => {
           transition={{ duration: 1 }}
         >
           <span className="text-brand-primary font-black uppercase tracking-[0.5em] text-xs mb-6 block">{tag}</span>
-          <h2 className="text-5xl md:text-7xl font-sans font-black text-brand-dark mb-10 tracking-tighter uppercase leading-[0.9]">
+          <h2 className="text-4xl sm:text-5xl md:text-7xl font-sans font-black text-brand-dark mb-10 tracking-tighter uppercase leading-[0.95]">
             {title} <br />
-            <span className="text-brand-primary italic text-4xl md:text-6xl">{subtitle}</span>
+            <span className="text-brand-primary italic text-3xl sm:text-4xl md:text-6xl">{subtitle}</span>
           </h2>
           <div className="w-16 h-1 bg-brand-primary/20 mx-auto mb-10" />
           <p className="text-brand-dark/70 text-xl md:text-2xl font-medium leading-relaxed max-w-3xl mx-auto">

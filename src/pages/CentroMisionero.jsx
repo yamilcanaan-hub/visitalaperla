@@ -138,7 +138,8 @@ const CentroMisionero = () => {
         </div>
       </section>
 
-      <StickyVideoScroll 
+      <StickyVideoScroll
+        palette="misionero"
         items={[
           {
             src: encodeURI("/videos/Camino de Guadalupe/Caminodeguadalupe1.mp4"),

@@ -29,7 +29,10 @@ const VideoItem = ({ item, isActive, palette }) => {
       
       {/* Text Content */}
       <div className="absolute left-4 md:left-8 bottom-4 md:bottom-8 z-10 flex flex-col justify-end items-start max-w-[90vw] md:max-w-2xl lg:max-w-3xl">
-        <div className={`bg-[var(--color-${palette}-primary)]/40 backdrop-blur-md border border-white/20 rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 shadow-2xl`}>
+        <div
+          style={{ backgroundColor: `color-mix(in srgb, var(--color-${palette}-primary) 40%, transparent)` }}
+          className="backdrop-blur-md border border-white/20 rounded-[1.5rem] md:rounded-[2rem] p-6 md:p-8 shadow-2xl"
+        >
           <h2 className="text-3xl md:text-4xl lg:text-5xl font-sans font-bold text-white tracking-tight drop-shadow-xl mb-2 md:mb-3">
             {item.title}
           </h2>
@@ -71,7 +74,7 @@ const StickyVideoScroll = ({ items = [], palette = 'nature' }) => {
   });
 
   return (
-    <section ref={containerRef} style={{ height: containerHeight }} className={`relative bg-[var(--color-${palette}-dark)]`}>
+    <section ref={containerRef} style={{ height: containerHeight, backgroundColor: `var(--color-${palette}-dark)` }} className="relative">
       <div className="sticky top-0 h-screen w-full overflow-hidden">
         <motion.div 
           animate={{ y: `-${activeIndex * 100}vh` }} 

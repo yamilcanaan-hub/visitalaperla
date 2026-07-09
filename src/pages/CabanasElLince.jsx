@@ -147,7 +147,7 @@ const CabanasElLince = () => {
           title={<>Cabañas<br /><span className="text-[var(--color-lince-accent)]">El Lince</span></>}
           subtitle="Donde el volcán se toca con las manos."
           badge="Hospedaje de Alta Montaña · La Perla"
-          buttonColorClass="bg-[var(--color-lince-primary)] text-white hover:bg-[var(--color-lince-dark)]"
+          buttonColorClass="btn-rainbow-lince btn-variant-dark"
           actionText="Descubrir las Cabañas"
           onActionClick={() => document.getElementById('atractivos').scrollIntoView({ behavior: 'smooth' })}
           bgElement={

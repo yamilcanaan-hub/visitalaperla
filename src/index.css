@@ -155,18 +155,16 @@ h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-sans) !important;
   font-weight: 700;
   letter-spacing: -0.03em;
+  text-wrap: balance;
 }
 
 @media (max-width: 1024px) {
   html, body {
     overflow-x: clip;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     overflow-wrap: break-word;
-    word-wrap: break-word;
-    -webkit-hyphens: auto;
-    hyphens: auto;
   }
 }
 
@@ -259,6 +257,11 @@ h1.tracking-tighter, h2.tracking-tighter, .tracking-tighter {
 .btn-rainbow-eco {
   --btn-bg: var(--color-eco-primary);
   --btn-border-gradient: linear-gradient(90deg, var(--color-eco-primary), var(--color-eco-light), var(--color-eco-accent), var(--color-eco-muted), var(--color-eco-dark), var(--color-eco-primary));
+}
+
+.btn-rainbow-misionero {
+  --btn-bg: var(--color-misionero-primary);
+  --btn-border-gradient: linear-gradient(90deg, var(--color-misionero-primary), var(--color-misionero-light), var(--color-misionero-accent), var(--color-misionero-muted), var(--color-misionero-dark), var(--color-misionero-primary));
 }
 
 .btn-rainbow-gold {
