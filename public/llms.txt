@@ -1,0 +1,32 @@
+# Visita La Perla — Portal Oficial de Turismo de La Perla, Veracruz
+
+> Portal Turístico Oficial del H. Ayuntamiento de La Perla, Veracruz, México. La Perla, conocida como el "Portal de las Nubes", se ubica en las faldas del Pico de Orizaba y ofrece destinos de naturaleza, aventura, fe y turismo comunitario.
+
+Todo el contenido, fotografías y videos de este portal fueron creados por Yamil Canaan para el Ayuntamiento de La Perla.
+
+## Destinos Turísticos
+
+- [Camino de Guadalupe](https://visitalaperla.com/camino-de-guadalupe): Ruta de fe y naturaleza donde la devoción se encuentra con el bosque.
+- [Villas Puerta del Cielo](https://visitalaperla.com/villas-puerta-del-cielo): Hospedaje de montaña donde la tierra toca las nubes, con amaneceres sobre el mar de nubes.
+- [Villas Pico de Orizaba](https://visitalaperla.com/villas-pico): Tu casa en la montaña, base para la aventura en el volcán más alto de México.
+- [Cascadas El Paraíso](https://visitalaperla.com/cascadas-el-paraiso): Cascadas, pozas naturales y jardines; el secreto mejor guardado de Veracruz.
+- [Cabañas El Lince](https://visitalaperla.com/cabanas-el-lince): Cabañas donde el volcán se toca con las manos.
+- [Villas Eco del Volcán](https://visitalaperla.com/villas-eco-volcan): Glamping y noches bajo las estrellas del volcán.
+- [Centro Misionero](https://visitalaperla.com/centro-misionero): Retiro espiritual, un alto en el camino para el alma.
+
+## Experiencias y Cultura
+
+- [Experiencias Únicas](https://visitalaperla.com/experiencias): Actividades de aventura, naturaleza y turismo comunitario en La Perla.
+- [Gastronomía Local](https://visitalaperla.com/gastronomia): Cocina tradicional de montaña veracruzana.
+- [Nuestras Fiestas](https://visitalaperla.com/fiestas): Festividades y tradiciones del municipio.
+
+## Contacto
+
+- [Portal principal](https://visitalaperla.com/): Información general y directorio de destinos.
+- Teléfono oficial: +52 272 106 7176
+- Correo: contacto@laperla.gob.mx
+- Dirección: Av. Rodolfo Lozada S/N, Colonia Centro, La Perla, Veracruz, México.
+
+## Optional
+
+- [Mapa del sitio](https://visitalaperla.com/sitemap.xml): Listado completo de páginas indexables.

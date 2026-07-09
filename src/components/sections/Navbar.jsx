@@ -62,7 +62,7 @@ const Navbar = () => {
                 whileHover={{ rotate: 5, scale: 1.1 }}
                 className={`transition-all duration-500 ${isScrolled ? 'w-14 h-14' : 'w-20 h-20'}`}
               >
-                <img src="/logo.webp" alt="Logo La Perla" className="w-full h-full object-contain filter drop-shadow-lg" />
+                <img src="/logo.webp" alt="Logo La Perla" width="192" height="192" className="w-full h-full object-contain filter drop-shadow-lg" />
               </motion.div>
               <div className="flex flex-col">
                 <span className="font-black uppercase tracking-tighter italic leading-none text-white text-2xl">La Perla</span>

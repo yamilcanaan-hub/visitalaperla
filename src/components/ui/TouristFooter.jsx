@@ -18,13 +18,13 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
           {/* Logo and About */}
           <div className="flex flex-col gap-4">
             <div className="flex flex-col gap-2">
-              <img loading="lazy" src="/logo.webp" alt={`Logo ${centerName || 'La Perla'}`} className="h-12 w-auto object-contain self-start" />
+              <img loading="lazy" src="/logo.webp" alt={`Logo ${centerName || 'La Perla'}`} width="192" height="192" className="h-12 w-auto object-contain self-start" />
               <div className="flex flex-col">
                 <span className="text-xl font-sans font-black text-white leading-none tracking-tighter uppercase italic">{centerName || 'La Perla'}</span>
                 <span className="text-[9px] font-black uppercase tracking-[0.3em] mt-1" style={{ color: lightColor }}>Destino Turístico</span>
               </div>
             </div>
-            <p className="text-white/60 text-xs font-sans font-medium leading-relaxed max-w-xs">
+            <p className="text-white/80 text-xs font-sans font-medium leading-relaxed max-w-xs">
               Portal Turístico Oficial del H. Ayuntamiento de La Perla, Veracruz. Descubre nuestros destinos, experiencias y cultura.
             </p>
             <div className="flex gap-3">
@@ -80,18 +80,18 @@ const TouristFooter = ({ centerName, paletteCategory }) => {
         {/* Credits Section */}
         <div className="mt-4 mb-6 p-4 rounded-2xl bg-white/5 border border-white/10 text-center max-w-3xl mx-auto backdrop-blur-sm transition-all hover:bg-white/10 hover:border-white/20 group">
           <p className="text-white/70 text-xs leading-relaxed font-medium">
-            <span className="block font-black uppercase tracking-widest text-[10px] mb-2 transition-colors" style={{ color: baseColor }}>Hecho con el corazón</span>
+            <span className="block font-black uppercase tracking-widest text-[10px] mb-2 transition-colors" style={{ color: lightColor }}>Hecho con el corazón</span>
             El diseño web, desarrollo de la plataforma, así como todas las fotografías y videos mostrados en este portal, fueron creados íntegramente por <a href="https://www.instagram.com/yamilcanaan" target="_blank" rel="noopener noreferrer" className="text-white font-bold no-underline hover:text-white/80 transition-colors">Yamil Canaan</a>, por amor a La Perla.
           </p>
         </div>
 
-        <div className="pt-4 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-3 text-[9px] text-white/40 font-black uppercase tracking-widest">
+        <div className="pt-4 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-3 text-[9px] text-white/70 font-black uppercase tracking-widest">
           <p>© {new Date().getFullYear()} Ayuntamiento de La Perla, Veracruz.</p>
           <div className="flex gap-8">
             <a href="#" className="hover:text-white transition-colors">Transparencia</a>
             <a href="#" className="hover:text-white transition-colors">Aviso de Privacidad</a>
           </div>
-          <p className="italic opacity-60" style={{ color: lightColor }}>Portal de las Nubes</p>
+          <p className="italic" style={{ color: lightColor }}>Portal de las Nubes</p>
         </div>
       </div>
 

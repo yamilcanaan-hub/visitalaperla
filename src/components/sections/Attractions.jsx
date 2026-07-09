@@ -31,8 +31,9 @@ const Attractions = () => {
             }`}
             transition={{ type: "spring", stiffness: 140, damping: 20 }}
           >
-            <motion.img 
+            <motion.img
               src={attraction.image}
+              alt={`${attraction.title} — ${attraction.description}`}
               decoding="async"
               loading="lazy"
               className="absolute inset-0 w-full h-full object-cover transform-gpu will-change-[transform,filter]"
