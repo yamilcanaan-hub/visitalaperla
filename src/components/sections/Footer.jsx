@@ -75,7 +75,7 @@ const Footer = () => {
         {/* Credits Section */}
         <div className="mt-4 mb-6 p-4 rounded-2xl bg-white/5 border border-white/10 text-center max-w-3xl mx-auto backdrop-blur-sm transition-all hover:bg-white/10 hover:border-white/20 group">
           <p className="text-white/70 text-xs leading-relaxed font-medium">
-            <span className="block text-brand-light font-black uppercase tracking-widest text-[10px] mb-2 group-hover:text-white transition-colors">Hecho con el corazón</span>
+            <span className="block text-[#C9DCF5] font-black uppercase tracking-widest text-[10px] mb-2 group-hover:text-white transition-colors">Hecho con el corazón</span>
             El diseño web, desarrollo de la plataforma, así como todas las fotografías y videos mostrados en este portal, fueron creados íntegramente por <a href="https://www.instagram.com/yamilcanaan" target="_blank" rel="noopener noreferrer" className="text-white font-bold no-underline hover:text-white/80 transition-colors">Yamil Canaan</a>, por amor a La Perla.
           </p>
         </div>

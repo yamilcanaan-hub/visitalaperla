@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 import { ChevronDown, X, Play } from 'lucide-react';
 import Button from '../ui/Button';
@@ -18,6 +18,19 @@ const Hero = ({
   className = "h-screen"
 }) => {
   const [isModalOpen, setIsModalOpen] = useState(false);
+  // El video pesa mucho: se monta hasta que la página cargó para que no
+  // compita con imágenes y CSS en la ruta crítica (mientras, se ve el póster).
+  const [videoReady, setVideoReady] = useState(false);
+
+  useEffect(() => {
+    if (document.readyState === 'complete') {
+      setVideoReady(true);
+      return;
+    }
+    const onLoad = () => setVideoReady(true);
+    window.addEventListener('load', onLoad);
+    return () => window.removeEventListener('load', onLoad);
+  }, []);
 
   const handleActionClick = (e) => {
     if (videoModalSrc || youtubeVideoId) {
@@ -34,16 +47,25 @@ const Hero = ({
         {bgElement ? (
           bgElement
         ) : videoSrc ? (
-          <video 
-            src={videoSrc} 
-            autoPlay 
-            muted 
-            loop 
-            playsInline
-            preload="auto"
-            poster="/Imagenes/portada.webp"
-            className="w-full h-full object-cover scale-105"
-          />
+          videoReady ? (
+            <video
+              src={videoSrc}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload="auto"
+              poster="/Imagenes/portada.webp"
+              className="w-full h-full object-cover scale-105"
+            />
+          ) : (
+            <img
+              src="/Imagenes/portada.webp"
+              alt=""
+              fetchPriority="high"
+              className="w-full h-full object-cover scale-105"
+            />
+          )
         ) : null}
       </div>
 
