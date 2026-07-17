@@ -1,6 +1,8 @@
 import React, { useEffect, Suspense, lazy } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { AnimatePresence } from 'framer-motion';
+import { Analytics } from '@vercel/analytics/react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 
 // Layout
 import Navbar from './components/sections/Navbar';
@@ -63,6 +65,8 @@ function App() {
           </Suspense>
         </AnimatePresence>
       </SmoothScroll>
+      <Analytics />
+      <SpeedInsights />
     </Router>
   );
 }
